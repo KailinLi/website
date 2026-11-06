@@ -693,7 +693,9 @@ window.PUBLICATIONS = [
       <a>Zhongjie Jia</a>, <a>Dongjiang Li</a>, <a>Jiacheng Bao</a>, <a>Haoran Yang</a>,
       <a>Zhaoqing Chen</a>, <a>Yiming Sun</a>, <a>Bowen Zhou</a>`,
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://arxiv.org/abs/2610.27045">arxiv</a>`,
+    linksHtml: `<a href="https://internrobotics.github.io/physical-AI-book/">project page</a>
+      /
+      <a href="https://arxiv.org/abs/2610.27045">arxiv</a>`,
     abstractHtml: `This monograph examines physical AI as systems that perceive, model, and act on
       the physical world through feedback. It connects multimodal perception, physical data and
       simulation, world models, foundation models for manipulation and motor control, and
