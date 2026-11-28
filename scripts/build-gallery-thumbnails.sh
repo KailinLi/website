@@ -7,28 +7,20 @@ MANIFEST="$ROOT_DIR/site-gallery.js"
 CWEBP_BIN="${CWEBP_BIN:-cwebp}"
 WIDTH="${GALLERY_THUMB_WIDTH:-640}"
 QUALITY="${GALLERY_THUMB_QUALITY:-76}"
-SOURCE_LIST="$OUT_DIR/.sources.tsv"
-TMP_MANIFEST="$OUT_DIR/.site-gallery.$$.js"
-
 mkdir -p "$OUT_DIR"
+TEMP_DIR=$(mktemp -d "$OUT_DIR/.build.XXXXXX")
+trap 'rm -rf "$TEMP_DIR"' EXIT
+SOURCE_LIST="$TEMP_DIR/sources.tsv"
+TMP_MANIFEST="$TEMP_DIR/site-gallery.js"
 
-awk '
-  /^[[:space:]]*id: "/ {
-    line = $0
-    sub(/^[^"]*"/, "", line)
-    sub(/".*/, "", line)
-    id = line
-    next
-  }
-
-  id && /^[[:space:]]*(gallerySource|image): "/ {
-    line = $0
-    sub(/^[^"]*"/, "", line)
-    sub(/".*/, "", line)
-    print id "\t" line
-    id = ""
-  }
-' "$ROOT_DIR/site-data.js" > "$SOURCE_LIST"
+node - "$ROOT_DIR/site-data.js" > "$SOURCE_LIST" <<'JS'
+global.window = {};
+require(process.argv[2]);
+for (const { id, media = {} } of window.PUBLICATIONS) {
+  const source = media.gallerySource || media.image || media.hoverImage;
+  if (source) console.log(id + "\t" + source);
+}
+JS
 
 printf 'window.PUBLICATION_GALLERY = {\n' > "$TMP_MANIFEST"
 first=1
@@ -44,13 +36,13 @@ while IFS='	' read -r id source; do
   output="$OUT_DIR/$id.webp"
 
   if [ ! -f "$input" ]; then
-    printf 'Skip missing source: %s\n' "$source" >&2
-    continue
+    printf 'Missing gallery source: %s\n' "$source" >&2
+    exit 1
   fi
 
-  "$CWEBP_BIN" -quiet -q "$QUALITY" -metadata none -resize "$WIDTH" 0 "$input" -o "$output"
-  pixel_width=$(sips -g pixelWidth "$output" | awk '/pixelWidth/ { print $2 }')
-  pixel_height=$(sips -g pixelHeight "$output" | awk '/pixelHeight/ { print $2 }')
+  "$CWEBP_BIN" -quiet -q "$QUALITY" -metadata none -resize "$WIDTH" 0 "$input" -o "$TEMP_DIR/$id.webp"
+  pixel_width=$(sips -g pixelWidth "$TEMP_DIR/$id.webp" | awk '/pixelWidth/ { print $2 }')
+  pixel_height=$(sips -g pixelHeight "$TEMP_DIR/$id.webp" | awk '/pixelHeight/ { print $2 }')
 
   if [ "$first" -eq 0 ]; then
     printf ',\n' >> "$TMP_MANIFEST"
@@ -63,6 +55,8 @@ while IFS='	' read -r id source; do
 done < "$SOURCE_LIST"
 
 printf '\n};\n' >> "$TMP_MANIFEST"
+for thumbnail in "$TEMP_DIR"/*.webp; do
+  [ ! -f "$thumbnail" ] || mv "$thumbnail" "$OUT_DIR/"
+done
 mv "$TMP_MANIFEST" "$MANIFEST"
-rm -f "$SOURCE_LIST"
 printf 'Generated %s\n' "${MANIFEST#$ROOT_DIR/}"

@@ -1,3 +1,134 @@
+// Reuse verified profiles across papers. Unlisted authors render as plain text.
+window.AUTHOR_PROFILES = {
+  "Anran Xu": "https://anran-xu.github.io",
+  "Bang Zhang": "https://dblp.org/pid/11/4046.html",
+  "Baole Fang": "https://dblp.org/pid/383/7470.html",
+  "Bin Wang": "https://openreview.net/profile?id=~Bin_Wang44",
+  "Bin Zhao": "https://dblp.org/pid/73/4325-1.html",
+  "Bingqi Jiang": "https://dblp.org/pid/442/5669.html",
+  "Bo Dai": "http://daibo.info",
+  "Botian Xu": "https://scholar.google.com/citations?user=OLLsgKIAAAAJ&hl=en",
+  "Bowen Zhou": "https://web.ee.tsinghua.edu.cn/zhoubowen/en/index.htm",
+  "Cewu Lu": "https://www.mvig.org/",
+  "Chunhua Shen": "https://cshen.github.io/",
+  "Dahua Lin": "http://dahua.site/",
+  "Daiheng Gao": "https://github.com/tomguluson92",
+  "Dongzhan Zhou": "https://dblp.org/pid/236/4960.html",
+  "Feiyu Jia": "https://trap-1.github.io/",
+  "Furui Xu": "https://openreview.net/profile?id=~Furui_Xu1",
+  "Fuxian Huang": "https://dblp.org/pid/218/6206.html",
+  "Ganlin Yang": "https://ganlin-yang.github.io/",
+  "Hanlin Xu": "https://dblp.org/pid/311/0139.html",
+  "Hanqing Wang": "https://hanqingwangai.github.io/",
+  "Hanxue Zhang": "https://scholar.google.com/citations?user=vy5r8rMAAAAJ",
+  "Haoxiang Ma": "https://mahaoxiang822.github.io/",
+  "Haoyu Guo": "https://scholar.google.com/citations?user=56yI64J5Ot8C",
+  "Haoyu Zhen": "https://haoyuzhen.com",
+  "He Wang": "https://hughw19.github.io/",
+  "Hengjie Li": "https://dblp.org/pid/74/4555.html",
+  "Hongrui Zhu": "https://dblp.org/pid/257/6141.html",
+  "Huayi Wang": "https://why618188.github.io/",
+  "Jia Zeng": "https://zeng-jia.github.io/",
+  "Jiacheng Bao": "https://baojch.github.io/",
+  "Jiafei Cao": "https://openreview.net/profile?id=~Jiafei_Cao1",
+  "Jiahe Chen": "https://jiahe-chen.cn/",
+  "Jian Xu": "https://scholar.google.com/citations?user=hqyYoO0AAAAJ",
+  "Jianan Li": "https://openreview.net/profile?id=~Jianan_Li6",
+  "Jiangmiao Pang": "https://oceanpang.github.io/",
+  "Jianjun Zhou": "https://scholar.google.com/citations?user=D287PgIAAAAJ",
+  "Jiaqi Peng": "https://steinate.github.io/",
+  "Jiefeng Li": "https://jeffli.site",
+  "Jingbo Wang": "https://wangjingbo1219.github.io/",
+  "Jingping Wang": "https://scholar.google.com/citations?user=YmnK82wAAAAJ&hl=zh-CN",
+  "Jisong Cai": "https://huggingface.co/SereneC",
+  "Jun Lv": "https://lyuj1998.github.io",
+  "Junhao Cai": "https://caijunhao.github.io/",
+  "Junli Ren": "https://renjunli99.github.io/",
+  "Junting Dong": "https://jtdong.com/",
+  "Kaizhu Huang": "https://sites.google.com/view/kaizhu-huang-homepage",
+  "Kangning Yin": "https://yinkangning0124.github.io/",
+  "Kangrui Mao": "https://dblp.org/pid/372/7182.html",
+  "Ke Fan": "https://vankouf.github.io/",
+  "Kejian Wu": "https://scholar.google.com/citations?user=FXdoGrIAAAAJ",
+  "Kerui Ren": "https://cskrren.github.io/",
+  "Lei Han": "https://leihan.org/",
+  "Li Yi": "https://ericyi.github.io/",
+  "Liangjun Xing": "https://bb0928.github.io/",
+  "Licheng Zhong": "https://colmar-zlicheng.github.io",
+  "Lihe Ding": "https://dinglihe.github.io/",
+  "Linning Xu": "https://eveneveno.github.io/lnxu/",
+  "Lipeng Chen": "https://lipeng-chen.github.io/",
+  "Liu Liu": "https://liuliu66.github.io",
+  "Lixin Yang": "https://lixiny.github.io/",
+  "Long Ling": "https://dblp.org/pid/221/5485.html",
+  "Mei Han": "https://joymei.github.io",
+  "Ming Zhou": "https://www.mingzak.com/",
+  "Mu Huang": "https://wrioste.github.io/",
+  "Mulin Yu": "https://mulinyu.github.io/",
+  "Peng Zhang": "https://dblp.org/pid/21/1048-80.html",
+  "Ping Tan": "https://pingtan.people.ust.hk/",
+  "Puhao Li": "https://xiaoyao-li.github.io/",
+  "Qiaojun Yu": "https://scholar.google.com/citations?user=hOxT8QUAAAAJ&hl=zh-CN&oi=ao",
+  "Qin Zhao": "https://openreview.net/profile?id=~Qin_Zhao3",
+  "Qingwei Ben": "https://www.qingweiben.com/",
+  "Rui Zhang": "https://scholar.xjtlu.edu.cn/en/persons/RuiZhang02",
+  "Ruofei Liu": "https://lrf23.github.io/",
+  "Ruoli Dai": "https://cn.linkedin.com/in/tristan-ruoli-dai-b2369330",
+  "Shangding Gu": "https://people.eecs.berkeley.edu/~shangding.gu/",
+  "Shunlin Lu": "https://shunlinlu.github.io/",
+  "Siyuan Huang": "https://siyuanhuang.com/",
+  "Tai Wang": "https://tai-wang.github.io/",
+  "Tao Huang": "https://taohuang13.github.io/",
+  "Tao Lu": "https://inspirelt.github.io/",
+  "Tengyu Liu": "https://tengyu.ai/",
+  "Tianfan Xue": "http://tianfan.info/",
+  "Wei Yao": "https://yw0208.github.io/",
+  "Weiguang Zhao": "https://weiguangzhao.github.io/",
+  "Weinan Zhang": "https://wnzhang.net/",
+  "Weishuai Zeng": "https://zengweishuai.github.io/",
+  "Weixiang Zhong": "https://openreview.net/profile?id=~weixiang_zhong1",
+  "Wenqiang Xu": "https://wenqiangx.github.io",
+  "Wentao Zhang": "https://zwt006.github.io/",
+  "Xiao Chen": "https://xiao-chen.tech/",
+  "Xiaojie Niu": "https://njay12.github.io/",
+  "Xiaoxu Xu": "https://dblp.org/pid/223/5153.html",
+  "Xijie Yang": "https://yang-xijie.github.io/",
+  "Xingyu Miao": "https://xingy038.github.io/",
+  "Xinyin Zhang": "https://github.com/audu-123",
+  "Xinyu Zhan": "https://scholar.google.com/citations?user=WurpqEMAAAAJ",
+  "Xinyue Li": "https://scholar.google.com/citations?user=VuTRUg8AAAAJ",
+  "Xuchen Tang": "https://github.com/tangxch",
+  "Xueyuan Wei": "https://dblp.org/pid/419/8927.html",
+  "Xueyue Zhu": "https://dblp.org/pid/442/5932.html",
+  "Yan Ding": "https://yding25.com/",
+  "Yang Tang": "https://scholar.google.com/citations?user=fNV_KZMAAAAJ",
+  "Yang Tian": "https://scholar.google.com/citations?user=leXXHKwAAAAJ",
+  "Yangkun Zhu": "https://dblp.org/pid/328/9560.html",
+  "Yao Mu": "https://yaomarkmu.github.io",
+  "Yaping Li": "https://li-yaping.github.io/",
+  "Yating Wang": "https://scholar.google.com/citations?user=5SuBWh0AAAAJ",
+  "Yebin Liu": "https://www.au.tsinghua.edu.cn/en/info/1096/3380.htm",
+  "Yifei Zhao": "https://dblp.org/pid/63/6380-3.html",
+  "Yingxiang Xu": "https://dblp.org/pid/118/7384.html",
+  "Yiqun Wang": "https://22364yiqun.github.io/",
+  "Yuanzhen Zhou": "https://dblp.org/pid/361/5118.html",
+  "Yufei Xue": "https://scholar.google.com/citations?user=Tf3bZGgAAAAJ",
+  "Yukai Qi": "https://www.linkedin.com/in/yukaiqi",
+  "Yuliang Xiu": "https://xiuyuliang.cn",
+  "Yunsong Zhou": "https://zhouyunsong.github.io/",
+  "Yuping He": "https://dblp.org/pid/119/5884.html",
+  "Yuqiang Yang": "https://dblp.org/pid/119/9143.html",
+  "Yuyang Li": "https://yuyang.li/",
+  "Yuyin Yang": "https://scholar.google.com/citations?user=0yB_bqEAAAAJ&hl=en",
+  "Zenan Lin": "https://dblp.org/pid/245/9961.html",
+  "Zetao Cai": "https://healorcai.github.io/",
+  "Zhangzheng Tu": "https://zhangzhengtu.github.io/",
+  "Zhaxizhuoma": "https://dblp.org/pid/388/0611.html",
+  "Zherui Qiu": "https://zheruiqiu.github.io/",
+  "Zirui Wang": "https://scholar.google.com/citations?user=Vc3DCUIAAAAJ",
+  "Zizun Li": "https://scholar.google.com/citations?user=Etqv208AAAAJ"
+};
+
 // Array order controls both the list and gallery; authorRole only controls accents.
 window.PUBLICATIONS = [
   {
@@ -8,17 +139,12 @@ window.PUBLICATIONS = [
       video: "images/gallant_video.mp4",
       ratio: "16 / 9"
     },
-    titleHref: "#",
+    titleHref: "https://gallantloco.github.io",
     titleHtml: `<span class="small-caps">Gallant</span>: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains`,
-    authorsHtml: `<a href="https://www.qingweiben.com/">Qingwei Ben</a>*,
-      <a href="https://scholar.google.com/citations?user=OLLsgKIAAAAJ&hl=en">Botian Xu</a>*,
-      <strong>Kailin Li</strong>*,
-      <a href="https://trap-1.github.io/">Feiyu Jia</a>,
-      <a href="https://zwt006.github.io/">Wentao Zhang</a>,
-      <a href="https://scholar.google.com/citations?user=YmnK82wAAAAJ&hl=zh-CN">Jingping Wang</a>,
-      <a href="https://wangjingbo1219.github.io/">Jingbo Wang</a>,
-      <a href="http://dahua.site/">Dahua Lin</a>,
-      <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>`,
+    authors: [
+      "Qingwei Ben*", "Botian Xu*", "Kailin Li*", "Feiyu Jia", "Wentao Zhang", "Jingping Wang",
+      "Jingbo Wang", "Dahua Lin", "Jiangmiao Pang"
+    ],
     noteHtml: `(*=equal contribution)`,
     venueHtml: `<strong><em>CVPR</em>, 2026</strong> <strong class="highlight-badge">(Highlight)</strong>`,
     linksHtml: `<a href="https://gallantloco.github.io">project page</a>
@@ -41,13 +167,11 @@ window.PUBLICATIONS = [
       video: "images/maniptrans_cut.mp4",
       ratio: "2 / 1"
     },
-    titleHref: "#",
+    titleHref: "https://maniptrans.github.io/",
     titleHtml: `<span class="small-caps">ManipTrans</span>: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning`,
-    authorsHtml: `<strong>Kailin Li</strong>,
-      <a href="https://xiaoyao-li.github.io/">Puhao Li</a>,
-      <a href="https://tengyu.ai/">Tengyu Liu</a>,
-      <a href="https://yuyangli.com/">Yuyang Li</a>,
-      <a href="https://siyuanhuang.com/">Siyuan Huang</a>`,
+    authors: [
+      "Kailin Li", "Puhao Li", "Tengyu Liu", "Yuyang Li", "Siyuan Huang"
+    ],
     venueHtml: `<strong><em>CVPR</em>, 2025</strong>`,
     linksHtml: `<a href="https://maniptrans.github.io/">project page</a>
       /
@@ -76,13 +200,11 @@ window.PUBLICATIONS = [
       image: "images/semgrasp_teaser.png",
       ratio: "4 / 3"
     },
-    titleHref: "#",
+    titleHref: "https://kailinli.github.io/SemGrasp/",
     titleHtml: `<span class="small-caps">SemGrasp</span>: Semantic Grasp Generation via Language Aligned Discretization`,
-    authorsHtml: `<strong>Kailin Li</strong>,
-      <a href="https://scholar.google.com/citations?hl=en&user=GStTsxAAAAAJ">Jingbo Wang</a>,
-      <a href="https://lixiny.github.io">Lixin Yang</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>,
-      <a href="http://daibo.info">Bo Dai</a>`,
+    authors: [
+      "Kailin Li", "Jingbo Wang", "Lixin Yang", "Cewu Lu", "Bo Dai"
+    ],
     venueHtml: `<strong><em>ECCV</em>, 2024</strong> <strong class="award">(Oral Presentation)</strong>`,
     linksHtml: `<a href="https://kailinli.github.io/SemGrasp/">project page</a>
       /
@@ -108,18 +230,12 @@ window.PUBLICATIONS = [
       video: "images/FAVOR_dataset_cut.mp4",
       ratio: "4 / 3"
     },
-    titleHref: "#",
+    titleHref: "https://kailinli.github.io/FAVOR/",
     titleHtml: `<span class="small-caps">Favor</span>: Full-Body AR-Driven Virtual Object Rearrangement Guided by Instruction Text`,
-    authorsHtml: `<strong>Kailin Li</strong>,
-      <a href="">Lixin Yang</a>,
-      <a href="">Zenan Lin</a>,
-      <a href="">Jian Xu</a>,
-      <a href="">Xinyu Zhan</a>,
-      <a href="">Yifei Zhao</a>,
-      <a href="">Pengxiang Zhu</a>,
-      <a href="">Wenxiong Kang</a>,
-      <a href="">Kejian Wu</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>`,
+    authors: [
+      "Kailin Li", "Lixin Yang", "Zenan Lin", "Jian Xu", "Xinyu Zhan", "Yifei Zhao",
+      "Pengxiang Zhu", "Wenxiong Kang", "Kejian Wu", "Cewu Lu"
+    ],
     venueHtml: `<strong><em>AAAI</em>, 2024</strong>`,
     linksHtml: `<a href="https://kailinli.github.io/FAVOR/">project page</a>`,
     abstractHtml: `Rearranging objects is key in human-environment interaction, and creating natural sequences of such
@@ -140,17 +256,12 @@ window.PUBLICATIONS = [
       video: "images/chord_teaser.mp4",
       ratio: "16 / 9"
     },
-    titleHref: "#",
+    titleHref: "https://kailinli.github.io/CHORD/",
     titleHtml: `<span class="small-caps">Chord</span>: Category-level in-Hand Object Reconstruction via Shape Deformation`,
-    authorsHtml: `<strong>Kailin Li</strong>,
-      <a href="">Lixin Yang</a>,
-      <a href="">Haoyu Zhen</a>
-      <a href="">Zenan Lin</a>,
-      <a href="">Xinyu Zhan</a>,
-      <a href="">Licheng Zhong</a>,
-      <a href="">Jian Xu</a>,
-      <a href="">Kejian Wu</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>`,
+    authors: [
+      "Kailin Li", "Lixin Yang", "Haoyu Zhen", "Zenan Lin", "Xinyu Zhan", "Licheng Zhong",
+      "Jian Xu", "Kejian Wu", "Cewu Lu"
+    ],
     venueHtml: `<strong><em>ICCV</em>, 2023</strong>`,
     linksHtml: `<a href="https://kailinli.github.io/CHORD/">project page</a>
       /
@@ -174,15 +285,11 @@ window.PUBLICATIONS = [
       hoverImage: "images/oakink_after.png",
       ratio: "16 / 9"
     },
-    titleHref: "#",
+    titleHref: "https://github.com/lixiny/OakInk",
     titleHtml: `OakInk: A Large-scale Knowledge Repository for Understanding Hand-Object Interaction`,
-    authorsHtml: `<a href="https://lixiny.github.io">Lixin Yang</a>*,
-      <strong>Kailin Li</strong>*,
-      <a href="#">Xinyu Zhan</a>*,
-      <a href="#">Fei Wu</a>,
-      <a href="https://anran-xu.github.io">Anran Xu</a>,
-      <a href="https://liuliu66.github.io">Liu Liu</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>`,
+    authors: [
+      "Lixin Yang*", "Kailin Li*", "Xinyu Zhan*", "Fei Wu", "Anran Xu", "Liu Liu", "Cewu Lu"
+    ],
     noteHtml: `(*=equal contribution)`,
     venueHtml: `<strong><em>CVPR</em>, 2022</strong>`,
     linksHtml: `<a href="https://github.com/lixiny/OakInk">project</a>
@@ -207,22 +314,19 @@ window.PUBLICATIONS = [
       hoverImage: "images/artiboost_after.jpg",
       ratio: "16 / 9"
     },
-    titleHref: "#",
+    titleHref: "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_ArtiBoost_Boosting_Articulated_3D_Hand-Object_Pose_Estimation_via_Online_Exploration_CVPR_2022_paper.html",
     titleHtml: `ArtiBoost: Boosting Articulated 3D Hand-Object Pose Estimation via Online Exploration and Synthesis`,
-    authorsHtml: `<a href="https://lixiny.github.io">Lixin Yang</a>*,
-      <strong>Kailin Li</strong>*,
-      <a href="#">Xinyu Zhan</a>,
-      <a href="https://lyuj1998.github.io">Jun Lv</a>,
-      <a href="https://wenqiangx.github.io/robotflowproject/">Wenqiang Xu</a>,
-      <a href="https://jeffli.site">Jiefeng Li</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>`,
+    authors: [
+      "Lixin Yang*", "Kailin Li*", "Xinyu Zhan", "Jun Lv", "Wenqiang Xu", "Jiefeng Li",
+      "Cewu Lu"
+    ],
     noteHtml: `(*=equal contribution)`,
     venueHtml: `<strong><em>CVPR</em>, 2022</strong> <strong class="award">(Oral Presentation)</strong>`,
-    linksHtml: `<a href="#">project</a>
+    linksHtml: `<a href="https://openaccess.thecvf.com/content/CVPR2022/html/Yang_ArtiBoost_Boosting_Articulated_3D_Hand-Object_Pose_Estimation_via_Online_Exploration_CVPR_2022_paper.html">paper</a>
       /
       <a href="https://arxiv.org/abs/2109.05488">arxiv</a>
       /
-      <a href="https://github.com/MVIG-SJTU/ArtiBoost">code</a>`,
+      <a href="https://github.com/lixiny/ArtiBoost">code</a>`,
     abstractHtml: `We propose a lightweight online data enrichment method that boosts articulated hand-object pose
       estimation
       from the data perspective.
@@ -231,31 +335,78 @@ window.PUBLICATIONS = [
       hand-object benchmarks.`
   },
   {
+    id: "ada-bfm",
+    authorRole: "corresponding",
+    media: {
+      image: "images/ada-bfm.webp",
+      video: "images/ada-bfm.mp4",
+      ratio: "16 / 9"
+    },
+    titleHref: "https://ada-bfm.github.io/",
+    titleHtml: `Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction`,
+    authors: [
+      "Furui Xu*", "Weishuai Zeng*", "Zirui Wang*", "Kangning Yin", "Jiacheng Bao",
+      "Huayi Wang", "Yingying Qin", "Yufei Xue", "Yang Tang", "Zenghao Tang", "Kailin Li†",
+      "Jingbo Wang†", "Weinan Zhang†"
+    ],
+    markerTitles: { "*": "Equal contribution" },
+    noteHtml: `(†=corresponding authors)`,
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://ada-bfm.github.io/">project page</a> /
+      <a href="https://arxiv.org/abs/2611.31863">arxiv</a> /
+      <a href="https://ada-bfm.github.io/assets/videos/ada-bfm-film.mp4">video</a>`,
+    abstractHtml: `Ada-BFM adds a depth-conditioned adapter to a frozen humanoid behavior model so it can
+      respond to its surroundings while retaining its pretrained motion skills. On a real humanoid,
+      one terrain policy handles stairs, slopes, and curbs; a separate object policy lifts, carries,
+      and pushes boxes.`
+  },
+  {
+    id: "forge",
+    authorRole: "first",
+    media: {
+      image: "images/forge.webp",
+      video: "images/forge.mp4",
+      ratio: "1371 / 840"
+    },
+    titleHref: "https://bb0928.github.io/forge/",
+    titleHtml: `FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation`,
+    authors: [
+      "Liangjun Xing*", "Ke Fan*", "Kailin Li*", "Bin Wang", "Xiaojie Niu", "Qingwei Ben",
+      "Jiafei Cao", "Wei Yao", "Yebin Liu†", "Jingbo Wang†", "Weinan Zhang†"
+    ],
+    markerTitles: { "†": "Corresponding author" },
+    noteHtml: `(*=equal contribution)`,
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://bb0928.github.io/forge/">project page</a> /
+      <a href="https://arxiv.org/abs/2611.17142">arxiv</a> /
+      <a href="https://github.com/bb0928/FORGE">code</a> /
+      <a href="https://www.bilibili.com/video/BV1qkYa6zEx6/">video</a>`,
+    abstractHtml: `FORGE coordinates walking, foot placement, and wrist motion while estimating contact
+      forces from the robot's own joint signals, without wrist force sensors. Using this controller,
+      a learned policy lifted and carried a box with a 2 kg payload in 18 of 20 hardware trials.`
+  },
+  {
     id: "dart",
     authorRole: "first",
     media: {
       image: "images/DART.png",
       ratio: "4 / 3"
     },
-    titleHref: "#",
+    titleHref: "https://dart2022.github.io/",
     titleHtml: `DART: Articulated Hand Model with Diverse Accessories and Rich Textures`,
-    authorsHtml: `<a>Daiheng Gao</a>*,
-      <a href="https://xiuyuliang.cn">Yuliang Xiu</a>*,
-      <strong>Kailin Li</strong>*,
-      <a href="https://lixiny.github.io">Lixin Yang</a>*,
-      <br>
-      <a>Feng Wang</a>, <a>Peng Zhang</a>, <a>Bang Zhang</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>,
-      <a href="https://www.cs.sfu.ca/~pingtan/">Ping Tan</a>`,
+    authors: [
+      "Daiheng Gao*", "Yuliang Xiu*", "Kailin Li*", "Lixin Yang*", "Feng Wang", "Peng Zhang",
+      "Bang Zhang", "Cewu Lu", "Ping Tan"
+    ],
     noteHtml: `(*=equal contribution)`,
     venueHtml: `<strong><em>NeurIPS</em>, 2022</strong> <em> - Datasets and Benchmarks Track</em>`,
-    linksHtml: `<a href="https://dart20220.github.io">project (dataset)</a>
+    linksHtml: `<a href="https://dart2022.github.io/">project (dataset)</a>
       /
       <a href="https://openreview.net/forum?id=FPgCB_Z_0O">paper</a>
       /
-      <a href="#">arxiv</a>
+      <a href="https://arxiv.org/abs/2210.07650">arxiv</a>
       /
-      <a href="https://github.com/DART2022/DARTset">code</a>
+      <a href="https://github.com/DART2022/DART">code</a>
       /
       <a href="https://www.youtube.com/watch?v=VvlUYe-9b7U&feature=youtu.be">video</a>`,
     abstractHtml: `In this paper, we extend MANO with more Diverse Accessories and Rich Textures, namely DART.
@@ -272,25 +423,22 @@ window.PUBLICATIONS = [
       video: "images/internw0-delta.mp4",
       ratio: "1400 / 700"
     },
-    titleHref: "https://internrobotics.github.io/InternW0-Delta/",
+    titleHref: "https://sage-physicalai.github.io/InternW0-Delta/",
     titleHtml: `<span class="small-caps">InternW0-Δ</span>: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data`,
-    authorsHtml: `<a>Xingyu Miao</a>*, <a>Zizun Li</a>*, <a>Baole Fang</a>*,
-      <a>Kaiwen Song</a>*, <a>Tenghui Wang</a>*, <a>Hanxue Zhang</a>,
-      <a>Yating Wang</a>, <a>Xudong Li</a>*, <a>Yuping He</a>, <a>Xueyuan Wei</a>,
-      <a>Chao Gao</a>, <a>Xijie Yang</a>*, <a>Yingxiang Xu</a>, <a>Kerui Ren</a>,
-      <a>Wenqi Guo</a>, <a>Jianjun Zhou</a>, <a>Xinzhe Wang</a>, <a>Weiguang Zhao</a>,
-      <a>Ni Yang</a>, <a>Zetao Cai</a>, <a>Yufei Xue</a>, <a>Hengjie Li</a>,
-      <a>Zeyu He</a>, <a>Yuanzhen Zhou</a>, <a>Rong Fu</a>, <a>Jianyang Zhang</a>,
-      <a>Siwei Cui</a>, <a>Fuxian Huang</a>, <a>Yunsong Zhou</a>, <a>Xing Gao</a>,
-      <a>Yifei Yao</a>, <a>Qiaojun Yu</a>, <strong>Kailin Li</strong>,
-      <a>Ming Zhou</a>, <a>Mu Huang</a>, <a>Xinyue Li</a>, <a>Wenze Cui</a>,
-      <a>Bingqi Jiang</a>, <a>Xueyue Zhu</a>, <a>Junting Dong</a>†, <a>Haoyu Guo</a>†,
-      <a>Tao Lu</a>†, <a>Mulin Yu</a>†, <a>Bowen Zhou</a>, <a>Bin Zhao</a>,
-      <a>Tianfan Xue</a>, <a href="https://wnzhang.net/">Weinan Zhang</a>†,
-      <a>Chunhua Shen</a>†`,
+    authors: [
+      "Xingyu Miao*", "Zizun Li*", "Baole Fang*", "Kaiwen Song*", "Tenghui Wang*",
+      "Hanxue Zhang", "Yating Wang", "Xudong Li*", "Yuping He", "Xueyuan Wei", "Chao Gao",
+      "Xijie Yang*", "Yingxiang Xu", "Kerui Ren", "Wenqi Guo", "Jianjun Zhou", "Xinzhe Wang",
+      "Weiguang Zhao", "Ni Yang", "Zetao Cai", "Yufei Xue", "Hengjie Li", "Zeyu He",
+      "Yuanzhen Zhou", "Rong Fu", "Jianyang Zhang", "Siwei Cui", "Fuxian Huang",
+      "Yunsong Zhou", "Xing Gao", "Yifei Yao", "Qiaojun Yu", "Kailin Li", "Ming Zhou",
+      "Mu Huang", "Xinyue Li", "Wenze Cui", "Bingqi Jiang", "Xueyue Zhu", "Junting Dong†",
+      "Haoyu Guo†", "Tao Lu†", "Mulin Yu†", "Bowen Zhou", "Bin Zhao", "Tianfan Xue",
+      "Weinan Zhang†", "Chunhua Shen†"
+    ],
     noteHtml: `(*=equal contribution, †=corresponding author)`,
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://internrobotics.github.io/InternW0-Delta/">project page</a>
+    linksHtml: `<a href="https://sage-physicalai.github.io/InternW0-Delta/">project page</a>
       /
       <a href="https://arxiv.org/abs/2609.31394">arxiv</a>
       /
@@ -298,7 +446,7 @@ window.PUBLICATIONS = [
       /
       <a href="https://huggingface.co/collections/InternRobotics/internw0">models</a>
       /
-      <a href="https://internrobotics.github.io/InternW0-Delta/assets/videos/web/main-20260927/main-demo.mp4">video</a>`,
+      <a href="https://sage-physicalai.github.io/InternW0-Delta/assets/videos/web/main-20260927/main-demo.mp4">video</a>`,
     abstractHtml: `<span class="small-caps">InternW0-Δ</span> brings predictive dynamics into robot
       action generation without rolling out future video at inference. Coupled video and action experts
       learn from over 23,000 hours of robot, handheld-interface, and egocentric data, while future-state
@@ -314,24 +462,23 @@ window.PUBLICATIONS = [
       video: "images/internw0.mp4",
       ratio: "1400 / 669"
     },
-    titleHref: "https://internrobotics.github.io/internw0/",
+    titleHref: "https://sage-physicalai.github.io/internw0/",
     titleHtml: `<span class="small-caps">InternW0</span>: A Foundational Physical World Model for Efficient Real-World Interactions`,
-    authorsHtml: `<a>Jisong Cai</a>, <a>Yao Mu</a>, <a>Ganlin Yang</a>, <a>Zhe Cao</a>,
-      <a>Zhangzheng Tu</a>, <a>Xing Gao</a>, <strong>Kailin Li</strong>,
-      <a>Xinyu Zhan</a>, <a href="https://lixiny.github.io/">Lixin Yang</a>,
-      <a>Yangkun Zhu</a>, <a>Haoxiang Ma</a>, <a>Ming Zhou</a>, <a>Qiaojun Yu</a>,
-      <a>Yufei Xue</a>, <a>Liqun He</a>, <a>Yifei Yao</a>, <a>Yifan Zhu</a>,
-      <a>Long Ling</a>, <a>Bingqi Jiang</a>, <a>Haoyu Guo</a>, <a>Xueyue Zhu</a>,
-      <a>Bowen Zhou</a>, <a>Bin Zhao</a>, <a>Tianfan Xue</a>, <a>Chunhua Shen</a>,
-      <a href="https://wnzhang.net/">Weinan Zhang</a>`,
+    authors: [
+      "Jisong Cai", "Yao Mu", "Ganlin Yang", "Zhe Cao", "Zhangzheng Tu", "Xing Gao",
+      "Kailin Li", "Xinyu Zhan", "Lixin Yang", "Yangkun Zhu", "Haoxiang Ma", "Ming Zhou",
+      "Qiaojun Yu", "Yufei Xue", "Liqun He", "Yifei Yao", "Yifan Zhu", "Long Ling",
+      "Bingqi Jiang", "Haoyu Guo", "Xueyue Zhu", "Bowen Zhou", "Bin Zhao", "Tianfan Xue",
+      "Chunhua Shen", "Weinan Zhang"
+    ],
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://internrobotics.github.io/internw0/">project page</a>
+    linksHtml: `<a href="https://sage-physicalai.github.io/internw0/">project page</a>
       /
       <a href="https://arxiv.org/abs/2609.27656">arxiv</a>
       /
       <a href="https://github.com/InternRobotics/InternW0">code</a>
       /
-      <a href="https://internrobotics.github.io/internw0/videos/intro.mp4?v=20260924">video</a>`,
+      <a href="https://sage-physicalai.github.io/internw0/videos/intro.mp4?v=20260924">video</a>`,
     abstractHtml: `<span class="small-caps">InternW0</span> couples video prediction with action
       generation for closed-loop robot manipulation. An asynchronous architecture updates cached world
       representations from fresh observations, enabling fast control without regenerating video at
@@ -343,20 +490,18 @@ window.PUBLICATIONS = [
     id: "skel-wam",
     authorRole: "other",
     media: {
+      gallerySource: "images/skel-wam_alignment.webp",
+      galleryMaxRowShare: 0.4,
       image: "images/skel-wam_teaser.webp",
       video: "images/skel-wam.mp4",
       ratio: "1400 / 465"
     },
     titleHref: "https://healorcai.github.io/Skel-WAM/",
     titleHtml: `<span class="small-caps">Skel-WAM</span>: A Hand-Skeleton-Conditioned World Action Model for Human-to-Robot Manipulation Transfer`,
-    authorsHtml: `<a href="https://healorcai.github.io/">Zetao Cai</a>,
-      <a href="https://li-yaping.github.io/">Yaping Li</a>,
-      <a href="https://22364yiqun.github.io/">Yiqun Wang</a>, <a>Xinyu Zhan</a>,
-      <a>Yuyin Yang</a>, <a href="https://mahaoxiang822.github.io/">Haoxiang Ma</a>,
-      <strong>Kailin Li</strong>, <a href="https://inspirelt.github.io/">Tao Lu</a>,
-      <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>,
-      <a href="https://eveneveno.github.io/lnxu/">Linning Xu</a>†,
-      <a href="https://dahua.site/">Dahua Lin</a>†`,
+    authors: [
+      "Zetao Cai", "Yaping Li", "Yiqun Wang", "Xinyu Zhan", "Yuyin Yang", "Haoxiang Ma",
+      "Kailin Li", "Tao Lu", "Jiangmiao Pang", "Linning Xu†", "Dahua Lin†"
+    ],
     noteHtml: `(†=corresponding author)`,
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
     linksHtml: `<a href="https://healorcai.github.io/Skel-WAM/">project page</a>
@@ -382,18 +527,11 @@ window.PUBLICATIONS = [
     },
     titleHref: "https://humanoidtennis.github.io/AdaPT/",
     titleHtml: `<span class="small-caps">AdaPT</span>: Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking`,
-    authorsHtml: `<a href="https://taohuang13.github.io/">Tao Huang</a>*‡,
-      <a>Ruofei Liu</a>*, <a>Xuchen Tang</a>, <a>Xinyin Zhang</a>,
-      <a href="https://renjunli99.github.io/">Junli Ren</a>,
-      <a href="https://why618188.github.io/">Huayi Wang</a>,
-      <a href="https://trap-1.github.io/">Feiyu Jia</a>, <a>Yukai Qi</a>,
-      <a href="https://yinkangning0124.github.io/">Kangning Yin</a>,
-      <a href="https://zengweishuai.github.io/">Weishuai Zeng</a>,
-      <a href="https://lipeng-chen.github.io/">Lipeng Chen</a>, <a>Xi Li</a>, <a>Ting Wu</a>,
-      <strong>Kailin Li</strong>, <a>Ruoli Dai</a>,
-      <a href="https://wangjingbo1219.github.io/">Jingbo Wang</a>†,
-      <a href="https://leihan.org/">Lei Han</a>†‡,
-      <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>†`,
+    authors: [
+      "Tao Huang*‡", "Ruofei Liu*", "Xuchen Tang", "Xinyin Zhang", "Junli Ren", "Huayi Wang",
+      "Feiyu Jia", "Yukai Qi", "Kangning Yin", "Weishuai Zeng", "Lipeng Chen", "Xi Li",
+      "Ting Wu", "Kailin Li", "Ruoli Dai", "Jingbo Wang†", "Lei Han†‡", "Jiangmiao Pang†"
+    ],
     noteHtml: `(*=equal contribution, †=equal advising, ‡=project lead)`,
     venueHtml: `<strong><em>CoRL</em>, 2026</strong>`,
     linksHtml: `<a href="https://humanoidtennis.github.io/AdaPT/">project page</a>
@@ -418,20 +556,17 @@ window.PUBLICATIONS = [
       video: "images/internvla_a15.mp4",
       ratio: "2320 / 1493"
     },
-    titleHref: "https://internrobotics.github.io/internvla-a15.github.io/",
+    titleHref: "https://sage-physicalai.github.io/internvla-a15.github.io/",
     titleHtml: `<span class="small-caps">InternVLA-A1.5</span>: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization`,
-    authorsHtml: `<a>Haoxiang Ma</a>*, <a>Junhao Cai</a>*, <a>Xiaoxu Xu</a>*, <a>Hao Li</a>*,
-      <a>Yuyin Yang</a>*, <a>Yang Tian</a>*, <a>Jiafei Cao</a>*,
-      <br>
-      <a>Hongrui Zhu</a>, <a>Zherui Qiu</a>, <a>Zhaxizhuoma</a>, <a>Yuqiang Yang</a>,
-      <a>Jiaqi Peng</a>, <a>Xueyuan Wei</a>, <a>Yangkun Zhu</a>, <a>Jiahao Jiang</a>,
-      <a>Xing Gao</a>, <a>Hanqing Wang</a>, <a>Feng Yuan</a>, <strong>Kailin Li</strong>,
-      <a>Xueyue Zhu</a>, <a href="https://tai-wang.github.io/">Tai Wang</a>, <a>Yan Ding</a>,
-      <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>, <a>Jia Zeng</a>,
-      <a>Jingjing Zhang</a>, <a>Bowen Zhou</a>, <a>Yao Mu</a>, <a>Chunhua Shen</a>,
-      <a href="https://wnzhang.net/">Weinan Zhang</a>†`,
+    authors: [
+      "Haoxiang Ma*", "Junhao Cai*", "Xiaoxu Xu*", "Hao Li*", "Yuyin Yang*", "Yang Tian*",
+      "Jiafei Cao*", "Hongrui Zhu", "Zherui Qiu", "Zhaxizhuoma", "Yuqiang Yang", "Jiaqi Peng",
+      "Xueyuan Wei", "Yangkun Zhu", "Jiahao Jiang", "Xing Gao", "Hanqing Wang", "Feng Yuan",
+      "Kailin Li", "Xueyue Zhu", "Tai Wang", "Yan Ding", "Jiangmiao Pang", "Jia Zeng",
+      "Jingjing Zhang", "Bowen Zhou", "Yao Mu", "Chunhua Shen", "Weinan Zhang†"
+    ],
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://internrobotics.github.io/internvla-a15.github.io/">project page</a>
+    linksHtml: `<a href="https://sage-physicalai.github.io/internvla-a15.github.io/">project page</a>
       /
       <a href="https://arxiv.org/abs/2607.04988">arxiv</a>
       /
@@ -439,7 +574,7 @@ window.PUBLICATIONS = [
       /
       <a href="https://huggingface.co/collections/InternRobotics/internvla-a15">models</a>
       /
-      <a href="https://internrobotics.github.io/internvla-a15.github.io/videos/intro.mp4">video</a>`,
+      <a href="https://sage-physicalai.github.io/internvla-a15.github.io/videos/intro.mp4">video</a>`,
     abstractHtml: `<span class="small-caps">InternVLA-A1.5</span> unifies vision-language understanding,
       latent foresight, and continuous action generation in a single manipulation policy. A lightweight
       action expert preserves the pretrained VLM's semantic capability, while foresight tokens learn
@@ -457,17 +592,12 @@ window.PUBLICATIONS = [
     },
     titleHref: "https://scalebfm.github.io/",
     titleHtml: `Scaling Behavior Foundation Model for Humanoid Robots`,
-    authorsHtml: `<a href="https://zengweishuai.github.io/">Weishuai Zeng</a>*,
-      <a href="https://yinkangning0124.github.io/">Kangning Yin</a>*,
-      <a href="https://njay12.github.io/">Xiaojie Niu</a>*,
-      <a href="https://shunlinlu.github.io/">Shunlin Lu</a>, <a>Weixiang Zhong</a>,
-      <a href="https://jiahe-chen.cn/">Jiahe Chen</a>, <a href="https://trap-1.github.io/">Feiyu Jia</a>,
-      <a href="https://xiao-chen.tech/">Xiao Chen</a>, <a>Zirui Wang</a>, <a>Furui Xu</a>,
-      <a href="https://www.mingzak.com/">Ming Zhou</a>, <strong>Kailin Li</strong>,
-      <a href="https://wnzhang.net/">Weinan Zhang</a>, <a href="https://hughw19.github.io/">He Wang</a>,
-      <a href="https://ericyi.github.io/">Li Yi</a>, <a href="https://dahua.site/">Dahua Lin</a>,
-      <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>,
-      <a href="https://wangjingbo1219.github.io/">Jingbo Wang</a>`,
+    authors: [
+      "Weishuai Zeng*", "Kangning Yin*", "Xiaojie Niu*", "Shunlin Lu", "Weixiang Zhong",
+      "Jiahe Chen", "Feiyu Jia", "Xiao Chen", "Zirui Wang", "Furui Xu", "Ming Zhou",
+      "Kailin Li", "Weinan Zhang", "He Wang", "Li Yi", "Dahua Lin", "Jiangmiao Pang",
+      "Jingbo Wang"
+    ],
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
     linksHtml: `<a href="https://scalebfm.github.io/">project page</a>
       /
@@ -493,16 +623,11 @@ window.PUBLICATIONS = [
     },
     titleHref: "https://xiao-chen.tech/reactivebfm/",
     titleHtml: `<span class="small-caps">ReactiveBFM</span>: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control`,
-    authorsHtml: `<a href="https://xiao-chen.tech/">Xiao Chen</a>*,
-      <a href="https://zengweishuai.github.io/">Weishuai Zeng</a>*,
-      <a href="https://njay12.github.io/">Xiaojie Niu</a>*, <a>Zirui Wang</a>*, <a>Jianan Li</a>*,
-      <a href="https://why618188.github.io/">Huayi Wang</a>, <a>Furui Xu</a>,
-      <a href="https://jiahe-chen.cn/">Jiahe Chen</a>, <a>Weixiang Zhong</a>,
-      <a href="https://dinglihe.github.io/">Lihe Ding</a>, <strong>Kailin Li</strong>,
-      <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>,
-      <a href="https://tai-wang.github.io/">Tai Wang</a>,
-      <a href="http://tianfan.info/">Tianfan Xue</a>†,
-      <a href="https://wangjingbo1219.github.io/">Jingbo Wang</a>†`,
+    authors: [
+      "Xiao Chen*", "Weishuai Zeng*", "Xiaojie Niu*", "Zirui Wang*", "Jianan Li*",
+      "Huayi Wang", "Furui Xu", "Jiahe Chen", "Weixiang Zhong", "Lihe Ding", "Kailin Li",
+      "Jiangmiao Pang", "Tai Wang", "Tianfan Xue†", "Jingbo Wang†"
+    ],
     venueHtml: `<strong><em>CoRL</em>, 2026</strong>`,
     linksHtml: `<a href="https://xiao-chen.tech/reactivebfm/">project page</a>
       /
@@ -527,12 +652,9 @@ window.PUBLICATIONS = [
     },
     titleHref: "https://arxiv.org/abs/2603.28427",
     titleHtml: `Tele-Catch: Adaptive Teleoperation for Dexterous Dynamic 3D Object Catching`,
-    authorsHtml: `<a>Weiguang Zhao</a>,
-      <a>Junting Dong</a>,
-      <a>Rui Zhang</a>,
-      <strong>Kailin Li</strong>,
-      <a>Qin Zhao</a>,
-      <a>Kaizhu Huang</a>`,
+    authors: [
+      "Weiguang Zhao", "Junting Dong", "Rui Zhang", "Kailin Li", "Qin Zhao", "Kaizhu Huang"
+    ],
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
     linksHtml: `<a href="https://arxiv.org/abs/2603.28427">arxiv</a>`,
     abstractHtml: `<span class="small-caps">Tele-Catch</span> studies dexterous teleoperation for dynamic
@@ -552,10 +674,10 @@ window.PUBLICATIONS = [
     },
     titleHref: "https://doi.org/10.1109/TPAMI.2024.3372102",
     titleHtml: `Learning a Contact Potential Field for Modeling the Hand-Object Interaction`,
-    authorsHtml: `<a href="https://lixiny.github.io/">Lixin Yang</a>, <a>Xinyu Zhan</a>,
-      <strong>Kailin Li</strong>, <a href="https://wenqiangx.github.io/robotflowproject/">Wenqiang Xu</a>,
-      <a>Junming Zhang</a>, <a href="https://jeffli.site/">Jiefeng Li</a>,
-      <a href="https://www.mvig.org/">Cewu Lu</a>†`,
+    authors: [
+      "Lixin Yang", "Xinyu Zhan", "Kailin Li", "Wenqiang Xu", "Junming Zhang", "Jiefeng Li",
+      "Cewu Lu†"
+    ],
     noteHtml: `(†=corresponding author)`,
     venueHtml: `<strong><em>TPAMI</em>, 2024</strong>`,
     linksHtml: `<a href="https://doi.org/10.1109/TPAMI.2024.3372102">paper</a>
@@ -577,16 +699,12 @@ window.PUBLICATIONS = [
       hoverImage: "images/oakink2_after.png",
       ratio: "16 / 9"
     },
-    titleHref: "#",
+    titleHref: "https://oakink.net/v2/",
     titleHtml: `OAKINK2: A Dataset of Bimanual Hands-Object Manipulation in Complex Task Completion`,
-    authorsHtml: `<a href="">Xinyu Zhan</a>*,
-      <a href="">Lixin Yang</a>*,
-      <a href="">Yifei Zhao</a>,
-      <a href="">Kangrui Mao</a>,
-      <a href="">Hanlin Xu</a>,
-      <a href="">Zenan Lin</a>,
-      <strong>Kailin Li</strong>,
-      <a href="https://www.mvig.org">Cewu Lu</a>`,
+    authors: [
+      "Xinyu Zhan*", "Lixin Yang*", "Yifei Zhao", "Kangrui Mao", "Hanlin Xu", "Zenan Lin",
+      "Kailin Li", "Cewu Lu"
+    ],
     venueHtml: `<strong><em>CVPR</em>, 2024</strong>`,
     linksHtml: `<a href="https://oakink.net/v2/">project page</a>
       /
@@ -608,14 +726,11 @@ window.PUBLICATIONS = [
       video: "images/Color_NeuS_ghostbear.mp4",
       ratio: "16 / 9"
     },
-    titleHref: "#",
+    titleHref: "https://colmar-zlicheng.github.io/color_neus/",
     titleHtml: `Color-NeuS: Reconstructing Neural Implicit Surfaces with Color`,
-    authorsHtml: `<a>Licheng Zhong</a>*,
-      <a href="">Lixin Yang</a>*,
-      <strong>Kailin Li</strong>,
-      <a href="">Haoyu Zhen</a>
-      <a href="">Mei Han</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>,`,
+    authors: [
+      "Licheng Zhong*", "Lixin Yang*", "Kailin Li", "Haoyu Zhen", "Mei Han", "Cewu Lu"
+    ],
     venueHtml: `<strong><em>3DV</em>, 2024</strong>`,
     linksHtml: `<a href="https://colmar-zlicheng.github.io/color_neus/">project page</a>
       /
@@ -639,12 +754,9 @@ window.PUBLICATIONS = [
     },
     titleHref: "https://lixiny.github.io/CPF",
     titleHtml: `CPF: Learning a Contact Potential Field to Model the Hand-Object Interaction`,
-    authorsHtml: `<a href="https://lixiny.github.io">Lixin Yang</a>,
-      <a href="#">Xinyu Zhan</a>,
-      <strong>Kailin Li</strong>,
-      <a href="https://wenqiangx.github.io/robotflowproject/">Wenqiang Xu</a>,
-      <a href="https://jeffli.site">Jiefeng Li</a>,
-      <a href="https://www.mvig.org">Cewu Lu</a>`,
+    authors: [
+      "Lixin Yang", "Xinyu Zhan", "Kailin Li", "Wenqiang Xu", "Jiefeng Li", "Cewu Lu"
+    ],
     venueHtml: `<strong><em>ICCV</em>, 2021</strong>`,
     linksHtml: `<a href="https://lixiny.github.io/CPF">project</a>
       /
@@ -671,29 +783,26 @@ window.PUBLICATIONS = [
     id: "physical-ai",
     authorRole: "other",
     media: {
-      // Official book cover: https://internrobotics.github.io/physical-AI-book/images/monograph/cover-v4.png
+      // Official book cover: https://sage-physicalai.github.io/physical-AI-book/images/monograph/cover-v4.png
       image: "images/physical-ai_cover.webp",
       ratio: "2 / 3",
       listRatio: "1 / 1"
     },
     titleHref: "https://arxiv.org/abs/2610.27045",
     titleHtml: `Physical AI: Concepts, Techniques, and Challenges`,
-    authorsHtml: `<a href="https://wnzhang.net/">Weinan Zhang</a>, <a>Chunhua Shen</a>,
-      <a>Tianfan Xue</a>, <a>Bin Zhao</a>, <a>Bingqi Jiang</a>, <a>Zihan Guo</a>,
-      <a>Zicai Cui</a>, <a>Yang Li</a>, <a>Ming Zhou</a>, <a>Xinyuan Chen</a>,
-      <a>Lihe Ding</a>, <a>Xiao Chen</a>, <a>Yujin Wang</a>, <a>Shi Guo</a>,
-      <a>Junting Dong</a>, <a>Tao Lu</a>, <a>Xing Shen</a>, <a>Haoyu Guo</a>,
-      <a>Yao Mu</a>, <a>Haiyong Yu</a>, <a>Haoxiang Ma</a>, <a>Fuxian Huang</a>,
-      <a>Qiaojun Yu</a>, <a>Yunsong Zhou</a>, <strong>Kailin Li</strong>,
-      <a>Zirui Wang</a>, <a>Yufei Xue</a>, <a>Weishuai Zeng</a>, <a>Tao Huang</a>,
-      <a>Zhigang Wang</a>, <a>Junli Liu</a>, <a>Pengyuan Wu</a>, <a>Pingrui Zhang</a>,
-      <a>Haotian Wang</a>, <a>Dongzhan Zhou</a>, <a>Jiafei Cao</a>, <a>Feng Yuan</a>,
-      <a>Xinyi Ye</a>, <a>Quanli Xuan</a>, <a>Mulin Yu</a>, <a>Shangding Gu</a>,
-      <a>Kaiwen Song</a>, <a>Dong Wang</a>, <a>Jiarui Li</a>, <a>Kehui Liu</a>,
-      <a>Zhongjie Jia</a>, <a>Dongjiang Li</a>, <a>Jiacheng Bao</a>, <a>Haoran Yang</a>,
-      <a>Zhaoqing Chen</a>, <a>Yiming Sun</a>, <a>Bowen Zhou</a>`,
+    authors: [
+      "Weinan Zhang", "Chunhua Shen", "Tianfan Xue", "Bin Zhao", "Bingqi Jiang", "Zihan Guo",
+      "Zicai Cui", "Yang Li", "Ming Zhou", "Xinyuan Chen", "Lihe Ding", "Xiao Chen",
+      "Yujin Wang", "Shi Guo", "Junting Dong", "Tao Lu", "Xing Shen", "Haoyu Guo", "Yao Mu",
+      "Haiyong Yu", "Haoxiang Ma", "Fuxian Huang", "Qiaojun Yu", "Yunsong Zhou", "Kailin Li",
+      "Zirui Wang", "Yufei Xue", "Weishuai Zeng", "Tao Huang", "Zhigang Wang", "Junli Liu",
+      "Pengyuan Wu", "Pingrui Zhang", "Haotian Wang", "Dongzhan Zhou", "Jiafei Cao",
+      "Feng Yuan", "Xinyi Ye", "Quanli Xuan", "Mulin Yu", "Shangding Gu", "Kaiwen Song",
+      "Dong Wang", "Jiarui Li", "Kehui Liu", "Zhongjie Jia", "Dongjiang Li", "Jiacheng Bao",
+      "Haoran Yang", "Zhaoqing Chen", "Yiming Sun", "Bowen Zhou"
+    ],
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://internrobotics.github.io/physical-AI-book/">project page</a>
+    linksHtml: `<a href="https://sage-physicalai.github.io/physical-AI-book/">project page</a>
       /
       <a href="https://arxiv.org/abs/2610.27045">arxiv</a>`,
     abstractHtml: `This monograph examines physical AI as systems that perceive, model, and act on

@@ -4,12 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <meta name="author" content="Kailin Li">
 
   <title>Kailin Li</title>
 
   <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="preload" as="style" href="theme-dark.css">
   <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link id="dark-palette" rel="stylesheet" href="theme-dark.css" media="screen and (prefers-color-scheme: dark)">
 </head>
 
 <body>
@@ -18,6 +21,10 @@
     <div class="nav-links">
       <a href="#publications-heading">Publications</a>
       <a href="#misc-heading">Misc</a>
+      <button type="button" id="appearance-toggle" aria-label="Switch appearance" hidden>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2 M12 20v2 M4.93 4.93l1.41 1.41 M17.66 17.66l1.41 1.41 M2 12h2 M20 12h2 M6.34 17.66l-1.41 1.41 M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
     </div>
   </nav>
 
@@ -43,12 +50,12 @@
             and previously gained valuable experience at the General Vision Lab, <a
               href="https://www.bigai.ai">BIGAI</a>.
             My research aims to build robot intelligence that can understand, learn, and act through
-            physical interaction. I develop data-driven methods for <em class="research-focus">dexterous manipulation
-              and
-              humanoid <strong>loco-manipulation</strong></em>, drawing on egocentric interaction data and
-            embodied foundation models, with a focus on contact-rich skills, whole-body coordination, tool
-            use, sim-to-real transfer, cross-embodiment generalization, and emerging VLA/WAM manipulation
-            models.
+            physical interaction. I develop data-driven methods for <em class="research-focus"><span>dexterous manipulation</span>
+              and <span>humanoid <strong>loco-manipulation</strong></span></em>, drawing on egocentric interaction data
+            and embodied foundation models. My work spans contact-rich skills, whole-body coordination,
+            and tool use, with an emphasis on sim-to-real transfer and cross-embodiment generalization.
+            I also explore how VLA/WAM architectures can connect planning and control across the
+            system 0/1/2 hierarchy.
           </p>
           <p class="recruiting">
             <span class="recruiting-line">I am looking for self-driven candidates to join us at Shanghai AI
@@ -75,7 +82,7 @@
 
       <figure class="profile-figure">
         <a href="images/kailin-new.png">
-          <img src="images/kailin-new.png" alt="profile photo">
+          <img src="images/kailin-portrait.webp" width="600" height="600" alt="Kailin Li">
         </a>
       </figure>
     </section>

@@ -1,9 +1,30 @@
 (function () {
   const publications = window.PUBLICATIONS || [];
+  const authorProfiles = window.AUTHOR_PROFILES || {};
   const galleryManifest = window.PUBLICATION_GALLERY || {};
   const gallery = document.getElementById("publication-gallery");
   const list = document.getElementById("publications-list");
   const emailHolder = document.getElementById("email-link");
+
+  const palette = document.getElementById("dark-palette");
+  const toggle = document.getElementById("appearance-toggle");
+  if (palette && toggle) {
+    const systemQuery = palette.media;
+    const system = window.matchMedia(systemQuery);
+    const isDark = () => palette.media === systemQuery ? system.matches : palette.media === "screen";
+    const updateLabel = () => {
+      const action = isDark() ? "Switch to light mode" : "Switch to dark mode";
+      toggle.title = action;
+      toggle.setAttribute("aria-label", action);
+    };
+    toggle.addEventListener("click", () => {
+      palette.media = isDark() ? "not all" : "screen";
+      updateLabel();
+    });
+    system.addEventListener("change", updateLabel);
+    updateLabel();
+    toggle.hidden = false;
+  }
 
   if (emailHolder) {
     const encodedEmail = [73, 76, 78, 68, 76, 73, 76, 75, 86, 79, 81, 80, 101, 66, 72, 68, 76, 73, 11, 70, 74, 72];
@@ -66,43 +87,56 @@
     }
   };
 
-  const getAuthorRole = (publication) => {
-    if (["first", "corresponding", "other"].includes(publication.authorRole)) {
-      return publication.authorRole;
-    }
+  const getAuthorRole = (publication) => publication.authorRole || "other";
 
-    const roles = publication.roles || [];
-    const authors = htmlToText(publication.authorsHtml);
-    if (roles.includes("corresponding")) {
-      return "corresponding";
-    }
-    if (roles.includes("first") || /^Kailin Li\b/.test(authors) || /Kailin Li\s*\*/.test(authors)) {
-      return "first";
-    }
-    return "other";
+  const renderAuthors = (publication) => {
+    const row = document.createElement("div");
+    row.className = "paper-authors";
+    publication.authors.forEach((credit, index) => {
+      const markers = credit.match(/[*†‡]+$/)?.[0] || "";
+      const name = credit.slice(0, credit.length - markers.length);
+      const overrides = publication.profileOverrides || {};
+      const url = Object.hasOwn(overrides, name) ? overrides[name] : authorProfiles[name];
+      const group = document.createElement("span");
+      group.className = "paper-author";
+      const person = document.createElement(name === "Kailin Li" ? "strong" : url ? "a" : "span");
+      person.textContent = name;
+      if (person.tagName === "A") person.href = url;
+      group.append(person);
+      if (markers) {
+        const mark = document.createElement("sup");
+        mark.textContent = markers;
+        const explanation = publication.markerTitles?.[markers];
+        if (explanation) mark.title = explanation;
+        group.append(mark);
+      }
+      if (index < publication.authors.length - 1) group.append(",");
+      row.append(group, " ");
+    });
+    return row;
   };
 
-  const getPublicationTone = (publication) => {
-    if (publication.tone) {
-      return publication.tone;
+  const distinctions = ["Oral", "Highlight", "Spotlight"];
+  const getDistinction = (publication, venue) => distinctions.find((label) =>
+    (publication.roles || []).includes(label.toLowerCase()) || new RegExp(`\\b${label}\\b`, "i").test(venue)
+  );
+  const getPublicationTone = (publication) => publication.tone
+    || getDistinction(publication, htmlToText(publication.venueHtml))?.toLowerCase()
+    || getAuthorRole(publication);
+
+  const galleryBadge = (publication) => {
+    const venue = htmlToText(publication.venueHtml);
+    const match = venue.match(/^([A-Z\d][A-Z\d.-]*),\s*((?:19|20)\d{2})\b/i);
+    if (!match || /\b(arxiv|preprint|submitted|under review|in review)\b/i.test(venue)) {
+      return null;
     }
-
-    const text = htmlToText([
-      publication.authorsHtml,
-      publication.noteHtml,
-      publication.venueHtml
-    ].filter(Boolean).join(" "));
-    const roles = publication.roles || [];
-
-    if (roles.includes("highlight") || /\bHighlight\b/i.test(text)) {
-      return "highlight";
-    }
-
-    if (roles.includes("oral") || /Oral Presentation/i.test(text)) {
-      return "oral";
-    }
-
-    return getAuthorRole(publication);
+    const [, name, year] = match;
+    return {
+      short: name === "TPAMI" ? name : name + year.slice(-2),
+      full: `${name} ${year}`,
+      distinction: getDistinction(publication, venue),
+      role: getAuthorRole(publication)
+    };
   };
 
   const mediaLayer = (source, className, type) => {
@@ -112,10 +146,7 @@
 
     if (type === "video") {
       return `
-        <video class="media-layer ${className}" muted autoplay loop playsinline preload="metadata" aria-hidden="true">
-          <source src="${source}" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
+        <video class="media-layer ${className}" data-src="${source}" muted loop playsinline preload="none" aria-hidden="true"></video>
       `;
     }
 
@@ -154,7 +185,7 @@
 
   const galleryItems = publications.map((publication, index) => {
     const media = publication.media || {};
-    const fallbackSrc = media.image || media.hoverImage;
+    const fallbackSrc = media.gallerySource || media.image || media.hoverImage;
     const generatedMedia = publication.id ? galleryManifest[publication.id] : null;
     const usesGeneratedSrc = !media.galleryImage && generatedMedia && generatedMedia.src;
     const src = media.galleryImage
@@ -177,7 +208,9 @@
       fallbackSrc,
       index,
       title: htmlToText(publication.titleHtml),
+      badge: galleryBadge(publication),
       tone: getPublicationTone(publication),
+      maxRowShare: media.galleryMaxRowShare,
       ratio: explicitGalleryRatio || generatedRatio || ratioToNumber(media.ratio || media.listRatio)
     };
   }).filter(Boolean);
@@ -216,6 +249,14 @@
         const targetDelta = rowHeight - options.targetHeight;
         let cost = targetDelta * targetDelta;
 
+        // An editorial width preference can favor a denser row without cropping any image.
+        for (const item of rowItems) {
+          if (item.maxRowShare) {
+            const excess = Math.max(0, item.ratio * rowHeight - item.maxRowShare * availableWidth);
+            cost += 4 * excess * excess;
+          }
+        }
+
         if (rowHeight < options.minHeight) {
           cost += Math.pow(options.minHeight - rowHeight, 2) * 4;
         }
@@ -249,12 +290,16 @@
     return fallbackRows;
   };
 
+  let lastGalleryWidth = 0;
   const renderGallery = (items) => {
     if (!gallery || !items.length) {
       return;
     }
 
     const galleryWidth = Math.max(1, gallery.clientWidth);
+    if (galleryWidth === lastGalleryWidth) return;
+    lastGalleryWidth = galleryWidth;
+    const focusedTile = gallery.contains(document.activeElement) ? document.activeElement.hash : null;
     const style = window.getComputedStyle(gallery);
     const gap = Number.parseFloat(style.getPropertyValue("--gallery-gap")) || 4;
     const isCompact = galleryWidth < 640;
@@ -290,7 +335,25 @@
         link.className = `gallery-tile tone-${item.tone} is-loading`;
         link.href = item.href;
         link.style.width = `${width}px`;
-        link.setAttribute("aria-label", item.title);
+        const badge = item.badge;
+        if (badge) {
+          const roleNames = { first: "First or co-first author", corresponding: "Corresponding author", other: "Co-author" };
+          const details = [badge.full, badge.distinction, roleNames[badge.role]].filter(Boolean).join(", ");
+          link.setAttribute("aria-label", `${item.title}. ${details}`);
+          link.title = details;
+          const tag = document.createElement("span");
+          tag.className = `gallery-badge role-${badge.role}`;
+          tag.textContent = badge.short;
+          if (badge.distinction) {
+            const honor = document.createElement("span");
+            honor.className = `badge-honor honor-${badge.distinction.toLowerCase()}`;
+            honor.textContent = badge.distinction;
+            tag.append(" ", honor);
+          }
+          link.appendChild(tag);
+        } else {
+          link.setAttribute("aria-label", item.title);
+        }
 
         const image = document.createElement("img");
         image.alt = item.title;
@@ -332,6 +395,10 @@
     });
 
     gallery.setAttribute("aria-busy", "false");
+    if (focusedTile) {
+      Array.from(gallery.querySelectorAll(".gallery-tile")).find(tile => tile.hash === focusedTile)
+        ?.focus({ preventScroll: true });
+    }
   };
 
   if (gallery && galleryItems.length) {
@@ -367,7 +434,6 @@
     }
 
     const rows = [
-      publication.authorsHtml && `<div class="paper-authors">${publication.authorsHtml}</div>`,
       publication.noteHtml && `<div class="paper-note">${publication.noteHtml}</div>`,
       publication.venueHtml && `<div class="paper-venue">${publication.venueHtml}</div>`,
       publication.linksHtml && `<div class="paper-links">${publication.linksHtml}</div>`
@@ -379,7 +445,7 @@
       </div>
       <div class="paper-content">
         <h3 class="paper-title">
-          <a href="${publication.titleHref || "#"}">${publication.titleHtml}</a>
+          ${publication.titleHref ? `<a href="${publication.titleHref}">${publication.titleHtml}</a>` : publication.titleHtml}
         </h3>
         <div class="paper-meta">
           ${rows}
@@ -388,6 +454,72 @@
       </div>
     `;
 
+    article.querySelector(".paper-meta").prepend(renderAuthors(publication));
     list.appendChild(article);
   });
+
+  if ("IntersectionObserver" in window) {
+    const entrances = new IntersectionObserver((entries, observer) => {
+      for (const { target, isIntersecting } of entries) {
+        if (isIntersecting) {
+          target.classList.replace("reveal-pending", "reveal-enter");
+          observer.unobserve(target);
+        }
+      }
+    }, { rootMargin: "0px 0px -12px 0px" });
+    const elements = document.querySelectorAll(
+      ".profile-figure, .hero h1, .bio > p, .contact-links, .section-heading, .paper-media, .paper-content, .misc-grid > p"
+    );
+    for (const element of elements) {
+      element.classList.add("reveal-pending");
+      entrances.observe(element);
+    }
+  }
+
+  // Keep posters visible until playback starts. Hidden previews never need to autoplay.
+  const videos = list.querySelectorAll("video[data-src]");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const touchBrowsing = window.matchMedia("(hover: none)");
+  const inView = new Set();
+  const pending = new Map();
+  const syncPreview = (video) => {
+    const card = video.closest(".publication-card");
+    const wanted = !reducedMotion.matches && !document.hidden && inView.has(video)
+      && (touchBrowsing.matches || card.matches(":hover, :focus-within"));
+    if (!wanted) {
+      clearTimeout(pending.get(video));
+      pending.delete(video);
+      video.pause();
+      video.classList.remove("is-playing");
+    } else if (video.paused && !video.error && !pending.has(video)) {
+      // Skip the cards that pass the pointer during a long gallery jump.
+      pending.set(video, setTimeout(() => {
+        pending.delete(video);
+        if (!video.hasAttribute("src")) video.src = video.dataset.src;
+        video.play().catch(() => {}); // Autoplay restrictions leave the poster in place.
+      }, video.hasAttribute("src") ? 0 : 200));
+    }
+  };
+  const visibility = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+    for (const { target, intersectionRatio } of entries) {
+      if (intersectionRatio >= 0.35) inView.add(target);
+      else inView.delete(target);
+      syncPreview(target);
+    }
+  }, { threshold: [0.35] }) : null;
+
+  for (const video of videos) {
+    const card = video.closest(".publication-card");
+    if (visibility) visibility.observe(video);
+    else if (!touchBrowsing.matches) inView.add(video);
+    for (const event of ["pointerenter", "pointerleave", "focusin", "focusout"]) {
+      card.addEventListener(event, () => queueMicrotask(() => syncPreview(video)));
+    }
+    video.addEventListener("playing", () => video.classList.toggle("is-playing", !video.paused));
+    video.addEventListener("error", () => video.classList.remove("is-playing"));
+  }
+  const refreshPreviews = () => videos.forEach(syncPreview);
+  document.addEventListener("visibilitychange", refreshPreviews);
+  reducedMotion.addEventListener("change", refreshPreviews);
+  touchBrowsing.addEventListener("change", refreshPreviews);
 })();
