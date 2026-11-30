@@ -20,6 +20,6 @@ window.PUBLICATION_GALLERY = {
   "cpf-tpami": { "src": "images/gallery/cpf-tpami.webp", "width": 640, "height": 299 },
   "oakink2": { "src": "images/gallery/oakink2.webp", "width": 640, "height": 341 },
   "color-neus": { "src": "images/gallery/color-neus.webp", "width": 640, "height": 340 },
-  "cpf": { "src": "images/gallery/cpf.webp", "width": 640, "height": 379 },
+  "cpf": { "src": "images/gallery/cpf.webp", "width": 640, "height": 749 },
   "physical-ai": { "src": "images/gallery/physical-ai.webp", "width": 640, "height": 960 }
 };

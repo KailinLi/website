@@ -748,9 +748,11 @@ window.PUBLICATIONS = [
     id: "cpf",
     authorRole: "other",
     media: {
-      image: "images/cpf_before.jpg",
+      // ICCV 2021, Fig. 2: use the regions-and-anchors panel at gallery scale.
+      gallerySource: "images/cpf-iccv-regions-anchors.webp",
+      image: "images/cpf-iccv-amano.webp",
       hoverImage: "images/cpf_after.png",
-      ratio: "16 / 9"
+      ratio: "1160 / 654"
     },
     titleHref: "https://lixiny.github.io/CPF",
     titleHtml: `CPF: Learning a Contact Potential Field to Model the Hand-Object Interaction`,
