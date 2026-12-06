@@ -13,6 +13,7 @@ window.AUTHOR_PROFILES = {
   "Chunhua Shen": "https://cshen.github.io/",
   "Dahua Lin": "http://dahua.site/",
   "Daiheng Gao": "https://github.com/tomguluson92",
+  "Dong Wang": "https://scholar.google.com/citations?user=dasL9V4AAAAJ",
   "Dongzhan Zhou": "https://dblp.org/pid/236/4960.html",
   "Feiyu Jia": "https://trap-1.github.io/",
   "Furui Xu": "https://openreview.net/profile?id=~Furui_Xu1",
@@ -21,6 +22,8 @@ window.AUTHOR_PROFILES = {
   "Hanlin Xu": "https://dblp.org/pid/311/0139.html",
   "Hanqing Wang": "https://hanqingwangai.github.io/",
   "Hanxue Zhang": "https://scholar.google.com/citations?user=vy5r8rMAAAAJ",
+  "Haotian Liang": "https://github.com/HHYHRHY",
+  "Haotong Luan": "https://haotongluan.github.io/",
   "Haoxiang Ma": "https://mahaoxiang822.github.io/",
   "Haoyu Guo": "https://scholar.google.com/citations?user=56yI64J5Ot8C",
   "Haoyu Zhen": "https://haoyuzhen.com",
@@ -94,6 +97,7 @@ window.AUTHOR_PROFILES = {
   "Xiaoxu Xu": "https://dblp.org/pid/223/5153.html",
   "Xijie Yang": "https://yang-xijie.github.io/",
   "Xingyu Miao": "https://xingy038.github.io/",
+  "Xinyi Chen": "https://quas-modo.github.io/",
   "Xinyin Zhang": "https://github.com/audu-123",
   "Xinyu Zhan": "https://scholar.google.com/citations?user=WurpqEMAAAAJ",
   "Xinyue Li": "https://scholar.google.com/citations?user=VuTRUg8AAAAJ",
@@ -123,8 +127,12 @@ window.AUTHOR_PROFILES = {
   "Zenan Lin": "https://dblp.org/pid/245/9961.html",
   "Zetao Cai": "https://healorcai.github.io/",
   "Zhangzheng Tu": "https://zhangzhengtu.github.io/",
+  "Zhaoyang Lyu": "https://zhaoyanglyu.github.io/",
   "Zhaxizhuoma": "https://dblp.org/pid/388/0611.html",
   "Zherui Qiu": "https://zheruiqiu.github.io/",
+  "Zhigang Wang": "https://dblp.org/pid/35/1989-2.html",
+  "Zhixuan Liang": "https://liang-zx.github.io/",
+  "Zhongxi Chen": "https://chenzhongxi-sjtu.github.io/",
   "Zirui Wang": "https://scholar.google.com/citations?user=Vc3DCUIAAAAJ",
   "Zizun Li": "https://scholar.google.com/citations?user=Etqv208AAAAJ"
 };
@@ -416,6 +424,57 @@ window.PUBLICATIONS = [
       perfect-aligned 3D labels, called DARTset.`
   },
   {
+    id: "sage-labbench",
+    authorRole: "other",
+    media: {
+      // Full Fig. 1 (Teaser.pdf); T04 and T06 video panels from Appendix B.1.
+      image: "images/sage-labbench.webp",
+      video: "images/sage-labbench-keyframes.mp4",
+      ratio: "2400 / 1395"
+    },
+    titleHref: "https://arxiv.org/abs/2612.01851",
+    titleHtml: `SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows`,
+    authors: [
+      "Hongtao Zhang*", "Yili Tang*", "Jiarui Li*", "Zhangrui Zhao*", "Qing Hu*", "Yuan Gao*",
+      "Haoxiang Ma*", "Haotong Luan*", "Chaojian Shi*", "Quanli Xuan*", "Jiankun Ren*", "Xinyi Ye*",
+      "Jin Dai*", "Yunsong Zhou", "Dongzhan Zhou", "Dong Wang", "Zhigang Wang", "Xing Gao",
+      "Kailin Li", "Yang Li", "Zhaoyang Lyu", "Xiaoxu Xu", "Xinyu Zhan", "Yuxiang Zhou",
+      "Liqun He", "Ziyan He", "Jiaqi Liu", "Weinan Zhang†", "Jiafei Cao†", "Bin Zhao†"
+    ],
+    markerTitles: { "*": "Core contributor", "†": "Corresponding author" },
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://arxiv.org/abs/2612.01851">arxiv</a> /
+      <a href="images/sage-labbench.webp">full figure</a> /
+      <a href="https://arxiv.org/html/2612.01851v1#S4">benchmark results</a> /
+      <a href="images/sage-labbench-keyframes.mp4">task keyframes</a>`,
+    abstractHtml: `SAGE-LabBench evaluates robot policies on ten laboratory tasks using Flexiv and Franka arms.
+      It scores both task success and the fraction of required steps completed in order. Across four policies
+      trained on 2,000 demonstrations, the best average success rate on long-horizon bimanual tasks was 56.3%.`
+  },
+  {
+    id: "dexwm-bench",
+    authorRole: "other",
+    media: {
+      // Use the complete world-model benchmark overview (Fig. 1) in both views.
+      image: "images/dexwm-bench.webp",
+      video: "images/dexwm-bench-frames.mp4",
+      ratio: "2560 / 1200"
+    },
+    titleHref: "https://arxiv.org/abs/2611.38699",
+    titleHtml: `DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models`,
+    authors: [
+      "Xinyi Chen", "Bin Wang", "Zhongxi Chen", "Haotian Liang", "Kailin Li", "Zhixuan Liang", "Yao Mu"
+    ],
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://arxiv.org/abs/2611.38699">arxiv</a> /
+      <a href="images/dexwm-bench.webp">full figure</a> /
+      <a href="images/dexwm-bench-frames.mp4">frame comparison</a>`,
+    abstractHtml: `DexWM-Bench tests whether world models follow individual finger commands, predict how
+      objects respond to contact, and generate videos from which a robot can recover useful actions.
+      Three of four models moved the correct arm in at least 98% of trials, but even the best model
+      moved the correct finger in only 30% of single-finger trials.`
+  },
+  {
     id: "internw0-delta",
     authorRole: "other",
     media: {
@@ -436,7 +495,7 @@ window.PUBLICATIONS = [
       "Haoyu Guo†", "Tao Lu†", "Mulin Yu†", "Bowen Zhou", "Bin Zhao", "Tianfan Xue",
       "Weinan Zhang†", "Chunhua Shen†"
     ],
-    noteHtml: `(*=equal contribution, †=corresponding author)`,
+    markerTitles: { "*": "Equal contribution", "†": "Corresponding author" },
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
     linksHtml: `<a href="https://sage-physicalai.github.io/InternW0-Delta/">project page</a>
       /
@@ -502,7 +561,7 @@ window.PUBLICATIONS = [
       "Zetao Cai", "Yaping Li", "Yiqun Wang", "Xinyu Zhan", "Yuyin Yang", "Haoxiang Ma",
       "Kailin Li", "Tao Lu", "Jiangmiao Pang", "Linning Xu†", "Dahua Lin†"
     ],
-    noteHtml: `(†=corresponding author)`,
+    markerTitles: { "†": "Corresponding author" },
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
     linksHtml: `<a href="https://healorcai.github.io/Skel-WAM/">project page</a>
       /
@@ -532,7 +591,7 @@ window.PUBLICATIONS = [
       "Feiyu Jia", "Yukai Qi", "Kangning Yin", "Weishuai Zeng", "Lipeng Chen", "Xi Li",
       "Ting Wu", "Kailin Li", "Ruoli Dai", "Jingbo Wang†", "Lei Han†‡", "Jiangmiao Pang†"
     ],
-    noteHtml: `(*=equal contribution, †=equal advising, ‡=project lead)`,
+    markerTitles: { "*": "Equal contribution", "†": "Equal advising", "‡": "Project lead" },
     venueHtml: `<strong><em>CoRL</em>, 2026</strong>`,
     linksHtml: `<a href="https://humanoidtennis.github.io/AdaPT/">project page</a>
       /
@@ -678,7 +737,7 @@ window.PUBLICATIONS = [
       "Lixin Yang", "Xinyu Zhan", "Kailin Li", "Wenqiang Xu", "Junming Zhang", "Jiefeng Li",
       "Cewu Lu†"
     ],
-    noteHtml: `(†=corresponding author)`,
+    markerTitles: { "†": "Corresponding author" },
     venueHtml: `<strong><em>TPAMI</em>, 2024</strong>`,
     linksHtml: `<a href="https://doi.org/10.1109/TPAMI.2024.3372102">paper</a>
       /

@@ -106,7 +106,8 @@
       if (markers) {
         const mark = document.createElement("sup");
         mark.textContent = markers;
-        const explanation = publication.markerTitles?.[markers];
+        const explanation = Array.from(markers, symbol => publication.markerTitles?.[symbol])
+          .filter(Boolean).join("; ");
         if (explanation) mark.title = explanation;
         group.append(mark);
       }
@@ -434,7 +435,7 @@
     }
 
     const rows = [
-      publication.noteHtml && `<div class="paper-note">${publication.noteHtml}</div>`,
+      getAuthorRole(publication) !== "other" && publication.noteHtml && `<div class="paper-note">${publication.noteHtml}</div>`,
       publication.venueHtml && `<div class="paper-venue">${publication.venueHtml}</div>`,
       publication.linksHtml && `<div class="paper-links">${publication.linksHtml}</div>`
     ].filter(Boolean).join("");

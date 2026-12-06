@@ -9,6 +9,8 @@ window.PUBLICATION_GALLERY = {
   "ada-bfm": { "src": "images/gallery/ada-bfm.webp", "width": 640, "height": 360 },
   "forge": { "src": "images/gallery/forge.webp", "width": 640, "height": 393 },
   "dart": { "src": "images/gallery/dart.webp", "width": 640, "height": 447 },
+  "sage-labbench": { "src": "images/gallery/sage-labbench.webp", "width": 640, "height": 372 },
+  "dexwm-bench": { "src": "images/gallery/dexwm-bench.webp", "width": 640, "height": 300 },
   "internw0-delta": { "src": "images/gallery/internw0-delta.webp", "width": 640, "height": 320 },
   "internw0": { "src": "images/gallery/internw0.webp", "width": 640, "height": 306 },
   "skel-wam": { "src": "images/gallery/skel-wam.webp", "width": 640, "height": 388 },
