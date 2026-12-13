@@ -38,10 +38,13 @@ window.AUTHOR_PROFILES = {
   "Jian Xu": "https://scholar.google.com/citations?user=hqyYoO0AAAAJ",
   "Jianan Li": "https://openreview.net/profile?id=~Jianan_Li6",
   "Jiangmiao Pang": "https://oceanpang.github.io/",
+  "Jiangning Zhang": "https://zhangzjn.github.io/",
   "Jianjun Zhou": "https://scholar.google.com/citations?user=D287PgIAAAAJ",
   "Jiaqi Peng": "https://steinate.github.io/",
   "Jiefeng Li": "https://jeffli.site",
   "Jingbo Wang": "https://wangjingbo1219.github.io/",
+  "Jingkun Yi": "https://openreview.net/profile?id=~jingkun_yi1",
+  "Jingli Lin": "https://rbler1234.github.io/jinglilin.github.io/",
   "Jingping Wang": "https://scholar.google.com/citations?user=YmnK82wAAAAJ&hl=zh-CN",
   "Jisong Cai": "https://huggingface.co/SereneC",
   "Jun Lv": "https://lyuj1998.github.io",
@@ -65,11 +68,13 @@ window.AUTHOR_PROFILES = {
   "Lixin Yang": "https://lixiny.github.io/",
   "Long Ling": "https://dblp.org/pid/221/5485.html",
   "Mei Han": "https://joymei.github.io",
+  "Mengchen Ma": "https://mengchen-robot.github.io/",
   "Ming Zhou": "https://www.mingzak.com/",
   "Mu Huang": "https://wrioste.github.io/",
   "Mulin Yu": "https://mulinyu.github.io/",
   "Peng Zhang": "https://dblp.org/pid/21/1048-80.html",
   "Ping Tan": "https://pingtan.people.ust.hk/",
+  "Pingrui Zhang": "https://github.com/zhangpingrui",
   "Puhao Li": "https://xiaoyao-li.github.io/",
   "Qiaojun Yu": "https://scholar.google.com/citations?user=hOxT8QUAAAAJ&hl=zh-CN&oi=ao",
   "Qin Zhao": "https://openreview.net/profile?id=~Qin_Zhao3",
@@ -78,6 +83,8 @@ window.AUTHOR_PROFILES = {
   "Ruofei Liu": "https://lrf23.github.io/",
   "Ruoli Dai": "https://cn.linkedin.com/in/tristan-ruoli-dai-b2369330",
   "Shangding Gu": "https://people.eecs.berkeley.edu/~shangding.gu/",
+  "Shuai Yang": "https://yangs03.github.io/",
+  "Shujie Zhang": "https://hishujie.github.io/",
   "Shunlin Lu": "https://shunlinlu.github.io/",
   "Siyuan Huang": "https://siyuanhuang.com/",
   "Tai Wang": "https://tai-wang.github.io/",
@@ -88,20 +95,24 @@ window.AUTHOR_PROFILES = {
   "Wei Yao": "https://yw0208.github.io/",
   "Weiguang Zhao": "https://weiguangzhao.github.io/",
   "Weinan Zhang": "https://wnzhang.net/",
+  "Weipeng Zhong": "https://github.com/PC1E-bit",
   "Weishuai Zeng": "https://zengweishuai.github.io/",
   "Weixiang Zhong": "https://openreview.net/profile?id=~weixiang_zhong1",
   "Wenqiang Xu": "https://wenqiangx.github.io",
   "Wentao Zhang": "https://zwt006.github.io/",
   "Xiao Chen": "https://xiao-chen.tech/",
   "Xiaojie Niu": "https://njay12.github.io/",
+  "Xiaokang Yang": "https://cs.sjtu.edu.cn/en/jiaoshiml/yangxiaokang.html",
   "Xiaoxu Xu": "https://dblp.org/pid/223/5153.html",
   "Xijie Yang": "https://yang-xijie.github.io/",
+  "Xing Shen": "https://xingbaji.github.io/",
   "Xingyu Miao": "https://xingy038.github.io/",
   "Xinyi Chen": "https://quas-modo.github.io/",
   "Xinyin Zhang": "https://github.com/audu-123",
   "Xinyu Zhan": "https://scholar.google.com/citations?user=WurpqEMAAAAJ",
   "Xinyue Li": "https://scholar.google.com/citations?user=VuTRUg8AAAAJ",
   "Xuchen Tang": "https://github.com/tangxch",
+  "Xudong Xu": "https://sheldontsui.github.io/",
   "Xueyuan Wei": "https://dblp.org/pid/419/8927.html",
   "Xueyue Zhu": "https://dblp.org/pid/442/5932.html",
   "Yan Ding": "https://yding25.com/",
@@ -115,6 +126,7 @@ window.AUTHOR_PROFILES = {
   "Yifei Zhao": "https://dblp.org/pid/63/6380-3.html",
   "Yingxiang Xu": "https://dblp.org/pid/118/7384.html",
   "Yiqun Wang": "https://22364yiqun.github.io/",
+  "Yong Liu": "https://scholar.google.com/citations?user=qYcgBbEAAAAJ",
   "Yuanzhen Zhou": "https://dblp.org/pid/361/5118.html",
   "Yufei Xue": "https://scholar.google.com/citations?user=Tf3bZGgAAAAJ",
   "Yukai Qi": "https://www.linkedin.com/in/yukaiqi",
@@ -134,6 +146,7 @@ window.AUTHOR_PROFILES = {
   "Zhixuan Liang": "https://liang-zx.github.io/",
   "Zhongxi Chen": "https://chenzhongxi-sjtu.github.io/",
   "Zirui Wang": "https://scholar.google.com/citations?user=Vc3DCUIAAAAJ",
+  "Zirui Zhou": "https://zr-zhou0o0.github.io/ZiruiZhou/",
   "Zizun Li": "https://scholar.google.com/citations?user=Etqv208AAAAJ"
 };
 
@@ -343,6 +356,38 @@ window.PUBLICATIONS = [
       hand-object benchmarks.`
   },
   {
+    id: "spavla",
+    authorRole: "corresponding",
+    media: {
+      // Project teaser and real_new_arrangement.mp4 at the project's original 3x playback speed.
+      image: "images/spavla.webp",
+      video: "images/spavla.mp4",
+      ratio: "1780 / 1416"
+    },
+    titleHref: "https://blinleaf.github.io/spavla/",
+    titleHtml: `SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation`,
+    profileOverrides: { "Bin Wang": "https://blinleaf.github.io/" },
+    authors: [
+      "Bin Wang*", "Xinyi Chen*", "Mengchen Ma*", "Pingrui Zhang", "Weipeng Zhong", "Xiaoxu Xu",
+      "Jingli Lin", "Shuai Yang", "Jiafei Cao", "Jingbo Wang", "Kailin Li†", "Weinan Zhang†"
+    ],
+    markerTitles: { "*": "Core contributor", "†": "Corresponding author" },
+    noteHtml: `(†=corresponding authors)`,
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://blinleaf.github.io/spavla/">project page</a> /
+      <a href="https://arxiv.org/abs/2612.11628">arxiv</a> /
+      <a href="https://github.com/blinleaf/SpaVLA">release status</a> /
+      <a href="https://github.com/blinleaf/SimplerEnv-Spatial">benchmark</a> /
+      <a href="https://huggingface.co/datasets/binwang02/ManiSpatial-565K">dataset card</a> /
+      <a href="https://huggingface.co/binwang02/SpaVLA-6B">model card</a> /
+      <a href="https://blinleaf.github.io/blog/2026/spavla/">blog</a> /
+      <a href="https://blinleaf.github.io/spavla/#video">video</a>`,
+    abstractHtml: `SpaVLA combines multiple camera views to identify the object or destination described
+      by a spatial instruction, then uses that answer to guide the robot's actions. When the target
+      plates moved more than 20 cm, SpaVLA succeeded in 11 of 16 real-robot trials. Neither baseline
+      succeeded in this setting.`
+  },
+  {
     id: "ada-bfm",
     authorRole: "corresponding",
     media: {
@@ -450,6 +495,29 @@ window.PUBLICATIONS = [
     abstractHtml: `SAGE-LabBench evaluates robot policies on ten laboratory tasks using Flexiv and Franka arms.
       It scores both task success and the fraction of required steps completed in order. Across four policies
       trained on 2,000 demonstrations, the best average success rate on long-horizon bimanual tasks was 56.3%.`
+  },
+  {
+    id: "robostep",
+    authorRole: "other",
+    media: {
+      image: "images/robostep.webp",
+      ratio: "1900 / 729",
+      galleryMaxRowShare: 0.42
+    },
+    titleHref: "https://arxiv.org/abs/2611.39097",
+    titleHtml: `RoboStep: Robot Rewards Benefit from Tracking Task Progress Step by Step`,
+    authors: [
+      "Shujie Zhang*", "Jingkun Yi*", "Zirui Zhou", "Xudong Xu", "Kailin Li",
+      "Xing Shen", "Xiaokang Yang", "Yong Liu", "Jiangning Zhang"
+    ],
+    markerTitles: { "*": "Equal contribution" },
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://arxiv.org/abs/2611.39097">arxiv</a> /
+      <a href="https://github.com/y2466206547-bit/RoboStep_material">benchmark code</a>`,
+    abstractHtml: `RoboStep uses a vision-language model to verify which steps a robot has completed
+      and select the reward for its current step. When a disturbance undoes earlier progress, the
+      policy can return to the missed step. In simulated recovery tests, this raised task success
+      from 1.5% to 76.0%.`
   },
   {
     id: "dexwm-bench",

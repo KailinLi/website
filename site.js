@@ -57,6 +57,27 @@
     return;
   }
 
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const viewer = document.getElementById("media-viewer");
+  const canExpand = typeof viewer?.showModal === "function";
+
+  // The short final section cannot scroll all the way to the top of the viewport.
+  const navLinks = Array.from(document.querySelectorAll(".top-nav a[href^='#']"));
+  const sections = navLinks.map(link => document.querySelector(link.hash));
+  let currentSection;
+  const markSection = () => {
+    const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    const threshold = Math.max(96, window.innerHeight * .25);
+    let active = navLinks[0];
+    sections.forEach((section, i) => {
+      if (atEnd || section.getBoundingClientRect().top <= threshold) active = navLinks[i];
+    });
+    if (currentSection === active) return;
+    currentSection?.removeAttribute("aria-current");
+    active.setAttribute("aria-current", "location");
+    currentSection = active;
+  };
+
   const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
 
   const ratioToNumber = (ratio) => {
@@ -154,7 +175,7 @@
     return `<img class="media-layer ${className}" src="${source}" alt="" loading="lazy" decoding="async">`;
   };
 
-  const renderMedia = (media) => {
+  const renderMedia = (media, id) => {
     if (!media || (!media.image && !media.video && !media.hoverImage)) {
       return "";
     }
@@ -176,10 +197,16 @@
       frameClasses.push("has-video-media");
     }
 
+    const expand = canExpand && media.image ? `
+      <button class="expand-media" type="button" aria-haspopup="dialog" aria-label="Enlarge figure"
+        aria-describedby="title-${id}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><title>Enlarge figure</title><path d="M15 3h6v6m0-6-7 7M3 21l7-7M9 21H3v-6"/></svg>
+      </button>` : "";
     return `
       <div class="${frameClasses.join(" ")}" style="--media-ratio: ${ratio}; --media-fit: ${fit}">
         ${base}
         ${hover}
+        ${expand}
       </div>
     `;
   };
@@ -316,9 +343,10 @@
     gallery.innerHTML = "";
     gallery.setAttribute("aria-busy", "true");
 
-    rows.forEach((row) => {
+    rows.forEach((row, rowIndex) => {
       const rowElement = document.createElement("div");
       rowElement.className = "gallery-row";
+      rowElement.style.setProperty("--reveal-delay", Math.min(rowIndex, 3) * 45 + "ms");
 
       const ratioSum = row.reduce((sum, item) => sum + item.ratio, 0) || row.length;
       const availableRowWidth = galleryWidth - gap * (row.length - 1);
@@ -386,7 +414,7 @@
 
         const label = document.createElement("span");
         label.className = "gallery-title";
-        label.textContent = item.title;
+        label.textContent = width < 240 || rowHeight < 125 ? item.title.split(":")[0] : item.title;
 
         link.append(image, label);
         rowElement.appendChild(link);
@@ -442,10 +470,10 @@
 
     article.innerHTML = `
       <div class="paper-media">
-        ${renderMedia(publication.media)}
+        ${renderMedia(publication.media, publication.id)}
       </div>
       <div class="paper-content">
-        <h3 class="paper-title">
+        <h3 class="paper-title" id="title-${publication.id}">
           ${publication.titleHref ? `<a href="${publication.titleHref}">${publication.titleHtml}</a>` : publication.titleHtml}
         </h3>
         <div class="paper-meta">
@@ -459,7 +487,11 @@
     list.appendChild(article);
   });
 
-  if ("IntersectionObserver" in window) {
+  markSection();
+  window.addEventListener("scroll", markSection, { passive: true });
+  window.addEventListener("resize", markSection);
+
+  if ("IntersectionObserver" in window && !reducedMotion.matches) {
     const entrances = new IntersectionObserver((entries, observer) => {
       for (const { target, isIntersecting } of entries) {
         if (isIntersecting) {
@@ -469,7 +501,7 @@
       }
     }, { rootMargin: "0px 0px -12px 0px" });
     const elements = document.querySelectorAll(
-      ".profile-figure, .hero h1, .bio > p, .contact-links, .section-heading, .paper-media, .paper-content, .misc-grid > p"
+      ".profile-figure, .hero h1, .bio > p, .contact-links, .section-heading, .gallery-row, .paper-media, .paper-content, .misc-grid > p"
     );
     for (const element of elements) {
       element.classList.add("reveal-pending");
@@ -479,13 +511,12 @@
 
   // Keep posters visible until playback starts. Hidden previews never need to autoplay.
   const videos = list.querySelectorAll("video[data-src]");
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const touchBrowsing = window.matchMedia("(hover: none)");
   const inView = new Set();
   const pending = new Map();
   const syncPreview = (video) => {
     const card = video.closest(".publication-card");
-    const wanted = !reducedMotion.matches && !document.hidden && inView.has(video)
+    const wanted = !viewer?.open && !reducedMotion.matches && !document.hidden && inView.has(video)
       && (touchBrowsing.matches || card.matches(":hover, :focus-within"));
     if (!wanted) {
       clearTimeout(pending.get(video));
@@ -523,4 +554,81 @@
   document.addEventListener("visibilitychange", refreshPreviews);
   reducedMotion.addEventListener("change", refreshPreviews);
   touchBrowsing.addEventListener("change", refreshPreviews);
+
+  if (canExpand) {
+    const stage = viewer.querySelector(".viewer-stage");
+    const title = viewer.querySelector("#viewer-title");
+    const switchMedia = viewer.querySelector("#viewer-toggle");
+    let media;
+    let alternate = false;
+
+    const showMedia = (useAlternate) => {
+      alternate = useAlternate;
+      stage.querySelector("video")?.pause();
+      switchMedia.hidden = !(media.video || media.hoverImage);
+      switchMedia.dataset.icon = alternate ? "image" : media.video ? "play" : "images";
+      switchMedia.title = alternate ? "Show original figure" : media.video ? "Play video" : "Show alternate figure";
+      switchMedia.setAttribute("aria-label", switchMedia.title);
+      if (alternate && media.video) {
+        const player = document.createElement("video");
+        player.src = media.video;
+        player.controls = player.playsInline = player.muted = true;
+        player.setAttribute("aria-label", title.textContent);
+        stage.replaceChildren(player);
+        player.play().catch(() => {}); // Native controls remain available.
+        return;
+      }
+
+      const image = new Image();
+      image.src = alternate ? media.hoverImage : media.image;
+      image.alt = title.textContent;
+      const zoom = document.createElement("button");
+      zoom.type = "button";
+      zoom.setAttribute("aria-label", "Zoom in");
+      zoom.append(image);
+      zoom.addEventListener("click", event => {
+        const rect = image.getBoundingClientRect();
+        const enlarged = zoom.classList.toggle("is-zoomed");
+        zoom.setAttribute("aria-label", enlarged ? "Zoom out" : "Zoom in");
+        if (!enlarged) return;
+        // Keep the selected part of a dense figure in view, including on narrow screens.
+        const x = event.detail ? (event.clientX - rect.left) / rect.width : .5;
+        const y = event.detail ? (event.clientY - rect.top) / rect.height : .5;
+        stage.scrollLeft = x * image.width - stage.clientWidth / 2;
+        stage.scrollTop = y * image.height - stage.clientHeight / 2;
+      });
+      stage.replaceChildren(zoom);
+    };
+
+    list.addEventListener("click", event => {
+      const opener = event.target.closest(".expand-media");
+      if (!opener) return;
+      const card = opener.closest(".publication-card");
+      media = publications.find(p => p.id === card.dataset.publication).media;
+      title.textContent = card.querySelector(".paper-title").textContent.trim();
+      showMedia(false);
+      viewer.showModal();
+      refreshPreviews();
+      if (!reducedMotion.matches && viewer.animate) {
+        const from = opener.getBoundingClientRect();
+        const to = viewer.getBoundingClientRect();
+        const x = from.left + from.width / 2 - (to.left + to.width / 2);
+        const y = from.top + from.height / 2 - (to.top + to.height / 2);
+        viewer.animate([
+          { transform: `translate(${x}px, ${y}px) scale(${from.width / to.width})`, opacity: .35 },
+          { transform: "none", opacity: 1 }
+        ], { duration: 320, easing: "cubic-bezier(.2,.75,.2,1)" });
+      }
+    });
+    switchMedia.addEventListener("click", () => showMedia(!alternate));
+    viewer.querySelector("#viewer-close").addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", event => {
+      if (event.target === viewer) viewer.close();
+    });
+    viewer.addEventListener("close", () => {
+      stage.querySelector("video")?.pause();
+      stage.replaceChildren();
+      refreshPreviews();
+    });
+  }
 })();
