@@ -19,6 +19,8 @@ window.AUTHOR_PROFILES = {
   "Furui Xu": "https://openreview.net/profile?id=~Furui_Xu1",
   "Fuxian Huang": "https://dblp.org/pid/218/6206.html",
   "Ganlin Yang": "https://ganlin-yang.github.io/",
+  "Guanqi He": "https://guanqihe.github.io/",
+  "Hangxu Liu": "https://github.com/liuhangxu-robin",
   "Hanlin Xu": "https://dblp.org/pid/311/0139.html",
   "Hanqing Wang": "https://hanqingwangai.github.io/",
   "Hanxue Zhang": "https://scholar.google.com/citations?user=vy5r8rMAAAAJ",
@@ -30,6 +32,8 @@ window.AUTHOR_PROFILES = {
   "He Wang": "https://hughw19.github.io/",
   "Hengjie Li": "https://dblp.org/pid/74/4555.html",
   "Hongrui Zhu": "https://dblp.org/pid/257/6141.html",
+  "Hongyang Li": "https://www.hongyang.li/",
+  "Hongzi Zhu": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/zhuhongzi.html",
   "Huayi Wang": "https://why618188.github.io/",
   "Jia Zeng": "https://zeng-jia.github.io/",
   "Jiacheng Bao": "https://baojch.github.io/",
@@ -40,6 +44,7 @@ window.AUTHOR_PROFILES = {
   "Jiangmiao Pang": "https://oceanpang.github.io/",
   "Jiangning Zhang": "https://zhangzjn.github.io/",
   "Jianjun Zhou": "https://scholar.google.com/citations?user=D287PgIAAAAJ",
+  "Jianyu Chen": "https://people.iiis.tsinghua.edu.cn/~jychen/",
   "Jiaqi Peng": "https://steinate.github.io/",
   "Jiefeng Li": "https://jeffli.site",
   "Jingbo Wang": "https://wangjingbo1219.github.io/",
@@ -48,9 +53,11 @@ window.AUTHOR_PROFILES = {
   "Jingping Wang": "https://scholar.google.com/citations?user=YmnK82wAAAAJ&hl=zh-CN",
   "Jisong Cai": "https://huggingface.co/SereneC",
   "Jun Lv": "https://lyuj1998.github.io",
+  "Junchi Yan": "https://en.zhiyuan.sjtu.edu.cn/en/faculty/451/detail",
   "Junhao Cai": "https://caijunhao.github.io/",
   "Junli Ren": "https://renjunli99.github.io/",
   "Junting Dong": "https://jtdong.com/",
+  "Kaipeng Fang": "https://kaipengfang.github.io/",
   "Kaizhu Huang": "https://sites.google.com/view/kaizhu-huang-homepage",
   "Kangning Yin": "https://yinkangning0124.github.io/",
   "Kangrui Mao": "https://dblp.org/pid/372/7182.html",
@@ -67,15 +74,18 @@ window.AUTHOR_PROFILES = {
   "Liu Liu": "https://liuliu66.github.io",
   "Lixin Yang": "https://lixiny.github.io/",
   "Long Ling": "https://dblp.org/pid/221/5485.html",
+  "Lue Fan": "https://lue.fan/",
   "Mei Han": "https://joymei.github.io",
   "Mengchen Ma": "https://mengchen-robot.github.io/",
   "Ming Zhou": "https://www.mingzak.com/",
+  "Minyi Guo": "https://cs.sjtu.edu.cn/~guo-my/",
   "Mu Huang": "https://wrioste.github.io/",
   "Mulin Yu": "https://mulinyu.github.io/",
   "Peng Zhang": "https://dblp.org/pid/21/1048-80.html",
   "Ping Tan": "https://pingtan.people.ust.hk/",
   "Pingrui Zhang": "https://github.com/zhangpingrui",
   "Puhao Li": "https://xiaoyao-li.github.io/",
+  "Qiang Zhang": "https://jonyzhang2023.github.io/",
   "Qiaojun Yu": "https://scholar.google.com/citations?user=hOxT8QUAAAAJ&hl=zh-CN&oi=ao",
   "Qin Zhao": "https://openreview.net/profile?id=~Qin_Zhao3",
   "Qingwei Ben": "https://www.qingweiben.com/",
@@ -100,9 +110,11 @@ window.AUTHOR_PROFILES = {
   "Weixiang Zhong": "https://openreview.net/profile?id=~weixiang_zhong1",
   "Wenqiang Xu": "https://wenqiangx.github.io",
   "Wentao Zhang": "https://zwt006.github.io/",
+  "Xiang Zhuo": "https://zxsheather.github.io/",
   "Xiao Chen": "https://xiao-chen.tech/",
   "Xiaojie Niu": "https://njay12.github.io/",
   "Xiaokang Yang": "https://cs.sjtu.edu.cn/en/jiaoshiml/yangxiaokang.html",
+  "Xiaosong Jia": "https://jiaxiaosong1002.github.io/",
   "Xiaoxu Xu": "https://dblp.org/pid/223/5153.html",
   "Xijie Yang": "https://yang-xijie.github.io/",
   "Xing Shen": "https://xingbaji.github.io/",
@@ -129,6 +141,7 @@ window.AUTHOR_PROFILES = {
   "Yong Liu": "https://scholar.google.com/citations?user=qYcgBbEAAAAJ",
   "Yuanzhen Zhou": "https://dblp.org/pid/361/5118.html",
   "Yufei Xue": "https://scholar.google.com/citations?user=Tf3bZGgAAAAJ",
+  "Yugang Jiang": "https://am.fudan.edu.cn/9e/b5/c48458a761525/page.htm",
   "Yukai Qi": "https://www.linkedin.com/in/yukaiqi",
   "Yuliang Xiu": "https://xiuyuliang.cn",
   "Yunsong Zhou": "https://zhouyunsong.github.io/",
@@ -137,8 +150,10 @@ window.AUTHOR_PROFILES = {
   "Yuyang Li": "https://yuyang.li/",
   "Yuyin Yang": "https://scholar.google.com/citations?user=0yB_bqEAAAAJ&hl=en",
   "Zenan Lin": "https://dblp.org/pid/245/9961.html",
+  "Zenghao Tang": "https://github.com/skywalkertzh",
   "Zetao Cai": "https://healorcai.github.io/",
   "Zhangzheng Tu": "https://zhangzhengtu.github.io/",
+  "Zhaoxiang Zhang": "https://people.ucas.ac.cn/~zhangzhaoxiang?language=en",
   "Zhaoyang Lyu": "https://zhaoyanglyu.github.io/",
   "Zhaxizhuoma": "https://dblp.org/pid/388/0611.html",
   "Zherui Qiu": "https://zheruiqiu.github.io/",
@@ -152,6 +167,64 @@ window.AUTHOR_PROFILES = {
 
 // Array order controls both the list and gallery; authorRole only controls accents.
 window.PUBLICATIONS = [
+  {
+    id: "spavla",
+    authorRole: "corresponding",
+    media: {
+      // Project teaser and real_new_arrangement.mp4 at the project's original 3x playback speed.
+      image: "images/spavla.webp",
+      video: "images/spavla.mp4",
+      ratio: "1780 / 1416"
+    },
+    titleHref: "https://blinleaf.github.io/spavla/",
+    titleHtml: `SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation`,
+    profileOverrides: { "Bin Wang": "https://blinleaf.github.io/" },
+    authors: [
+      "Bin Wang*", "Xinyi Chen*", "Mengchen Ma*", "Pingrui Zhang", "Weipeng Zhong", "Xiaoxu Xu",
+      "Jingli Lin", "Shuai Yang", "Jiafei Cao", "Jingbo Wang", "Kailin Li†", "Weinan Zhang†"
+    ],
+    markerTitles: { "*": "Core contributor", "†": "Corresponding author" },
+    noteHtml: `(†=corresponding authors)`,
+    venueHtml: `<strong><em>ICLR</em>, 2027</strong>`,
+    linksHtml: `<a href="https://blinleaf.github.io/spavla/">project page</a> /
+      <a href="https://arxiv.org/abs/2612.11628">arxiv</a> /
+      <a href="https://github.com/blinleaf/SpaVLA">release status</a> /
+      <a href="https://github.com/blinleaf/SimplerEnv-Spatial">benchmark</a> /
+      <a href="https://huggingface.co/datasets/binwang02/ManiSpatial-565K">dataset card</a> /
+      <a href="https://huggingface.co/binwang02/SpaVLA-6B">model card</a> /
+      <a href="https://blinleaf.github.io/blog/2026/spavla/">blog</a> /
+      <a href="https://blinleaf.github.io/spavla/#video">video</a>`,
+    abstractHtml: `SpaVLA combines multiple camera views to identify the object or destination described
+      by a spatial instruction, then uses that answer to guide the robot's actions. When the target
+      plates moved more than 20 cm, SpaVLA succeeded in 11 of 16 real-robot trials. Neither baseline
+      succeeded in this setting.`
+  },
+  {
+    id: "ada-bfm",
+    authorRole: "corresponding",
+    media: {
+      image: "images/ada-bfm.webp",
+      video: "images/ada-bfm.mp4",
+      ratio: "16 / 9"
+    },
+    titleHref: "https://ada-bfm.github.io/",
+    titleHtml: `Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction`,
+    authors: [
+      "Furui Xu*", "Weishuai Zeng*", "Zirui Wang*", "Kangning Yin", "Jiacheng Bao",
+      "Huayi Wang", "Yingying Qin", "Yufei Xue", "Yang Tang", "Zenghao Tang", "Kailin Li†",
+      "Jingbo Wang†", "Weinan Zhang†"
+    ],
+    markerTitles: { "*": "Equal contribution" },
+    noteHtml: `(†=corresponding authors)`,
+    venueHtml: `<strong><em>ICLR</em>, 2027</strong>`,
+    linksHtml: `<a href="https://ada-bfm.github.io/">project page</a> /
+      <a href="https://arxiv.org/abs/2611.31863">arxiv</a> /
+      <a href="https://ada-bfm.github.io/assets/videos/ada-bfm-film.mp4">video</a>`,
+    abstractHtml: `Ada-BFM adds a depth-conditioned adapter to a frozen humanoid behavior model so it can
+      respond to its surroundings while retaining its pretrained motion skills. On a real humanoid,
+      one terrain policy handles stairs, slopes, and curbs; a separate object policy lifts, carries,
+      and pushes boxes.`
+  },
   {
     id: "gallant",
     authorRole: "first",
@@ -356,62 +429,66 @@ window.PUBLICATIONS = [
       hand-object benchmarks.`
   },
   {
-    id: "spavla",
+    id: "egotrack",
     authorRole: "corresponding",
     media: {
-      // Project teaser and real_new_arrangement.mp4 at the project's original 3x playback speed.
-      image: "images/spavla.webp",
-      video: "images/spavla.mp4",
-      ratio: "1780 / 1416"
+      // Figures 1 and 3: training pipeline and paired human/G1 demonstrations.
+      image: "images/egotrack.webp",
+      hoverImage: "images/egotrack-real.webp",
+      ratio: "2280 / 691",
+      listRatio: "2052 / 754",
+      galleryMaxRowShare: 0.48
     },
-    titleHref: "https://blinleaf.github.io/spavla/",
-    titleHtml: `SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation`,
-    profileOverrides: { "Bin Wang": "https://blinleaf.github.io/" },
+    titleHref: "https://arxiv.org/abs/2612.25410",
+    titleHtml: `EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations`,
+    profileOverrides: {
+      "Bin Wang": "https://blinleaf.github.io/",
+      "ZiRui Wang": window.AUTHOR_PROFILES["Zirui Wang"]
+    },
     authors: [
-      "Bin Wang*", "Xinyi Chen*", "Mengchen Ma*", "Pingrui Zhang", "Weipeng Zhong", "Xiaoxu Xu",
-      "Jingli Lin", "Shuai Yang", "Jiafei Cao", "Jingbo Wang", "Kailin Li†", "Weinan Zhang†"
+      "Bin Wang*", "Zenghao Tang*", "Pingrui Zhang*", "ZiRui Wang*", "Zhangrui Chen*",
+      "Furui Xu", "Liangjun Xing", "Yufei Xue", "Xinyi Chen", "Kaixu Chen", "Xiaoxu Xu",
+      "Jingbo Wang", "Kailin Li†", "Weinan Zhang†"
     ],
-    markerTitles: { "*": "Core contributor", "†": "Corresponding author" },
+    markerTitles: { "*": "Equal contribution", "†": "Corresponding author" },
     noteHtml: `(†=corresponding authors)`,
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://blinleaf.github.io/spavla/">project page</a> /
-      <a href="https://arxiv.org/abs/2612.11628">arxiv</a> /
-      <a href="https://github.com/blinleaf/SpaVLA">release status</a> /
-      <a href="https://github.com/blinleaf/SimplerEnv-Spatial">benchmark</a> /
-      <a href="https://huggingface.co/datasets/binwang02/ManiSpatial-565K">dataset card</a> /
-      <a href="https://huggingface.co/binwang02/SpaVLA-6B">model card</a> /
-      <a href="https://blinleaf.github.io/blog/2026/spavla/">blog</a> /
-      <a href="https://blinleaf.github.io/spavla/#video">video</a>`,
-    abstractHtml: `SpaVLA combines multiple camera views to identify the object or destination described
-      by a spatial instruction, then uses that answer to guide the robot's actions. When the target
-      plates moved more than 20 cm, SpaVLA succeeded in 11 of 16 real-robot trials. Neither baseline
-      succeeded in this setting.`
+    linksHtml: `<a href="https://arxiv.org/abs/2612.25410">arxiv</a> /
+      <a href="images/egotrack-real.webp">real-robot results</a>`,
+    abstractHtml: `EgoTrack pretrains a world action model on 308,000 episodes derived from
+      first-person human videos, then replays task demonstrations in simulation to align robot
+      motion with the head-camera view. With five teleoperated demonstrations per task, adding
+      human data raised the Unitree G1's mean task completion rate from 8.3% to 38.9% across
+      three real-world tasks.`
   },
   {
-    id: "ada-bfm",
-    authorRole: "corresponding",
+    id: "dexmanip-survey",
+    authorRole: "first",
     media: {
-      image: "images/ada-bfm.webp",
-      video: "images/ada-bfm.mp4",
-      ratio: "16 / 9"
+      // Figure 3 and the corresponding contact dynamics animation from the project page.
+      image: "images/dexmanip-survey.webp",
+      video: "images/dexmanip-survey.mp4",
+      ratio: "1850 / 816"
     },
-    titleHref: "https://ada-bfm.github.io/",
-    titleHtml: `Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction`,
+    titleHref: "https://sage-physicalai.github.io/dexmanip_survey.github.io/",
+    titleHtml: `Hierarchical Policy Learning for Dexterous Manipulation: Status and Future`,
     authors: [
-      "Furui Xu*", "Weishuai Zeng*", "Zirui Wang*", "Kangning Yin", "Jiacheng Bao",
-      "Huayi Wang", "Yingying Qin", "Yufei Xue", "Yang Tang", "Zenghao Tang", "Kailin Li†",
-      "Jingbo Wang†", "Weinan Zhang†"
+      "Yunsong Zhou*", "Kailin Li*", "Xiaosong Jia", "Xuekun Jiang", "Hangxu Liu", "Chaojian Shi",
+      "Kaipeng Fang", "Jinchuan Shi", "Kaifeng Zhang", "Yunzhe Pan", "Guanqi He", "Letian Wang",
+      "Jianyu Chen", "Lixin Xu", "Hongyang Li", "Dong Wang", "Lue Fan", "Lixin Yang", "Hongzi Zhu",
+      "Minyi Guo", "Cewu Lu", "Junchi Yan", "Yugang Jiang", "Zhaoxiang Zhang", "Bin Zhao†",
+      "Weinan Zhang†"
     ],
-    markerTitles: { "*": "Equal contribution" },
-    noteHtml: `(†=corresponding authors)`,
+    markerTitles: { "*": "Equal contribution", "†": "Corresponding author" },
+    noteHtml: `(*=equal contribution)`,
     venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://ada-bfm.github.io/">project page</a> /
-      <a href="https://arxiv.org/abs/2611.31863">arxiv</a> /
-      <a href="https://ada-bfm.github.io/assets/videos/ada-bfm-film.mp4">video</a>`,
-    abstractHtml: `Ada-BFM adds a depth-conditioned adapter to a frozen humanoid behavior model so it can
-      respond to its surroundings while retaining its pretrained motion skills. On a real humanoid,
-      one terrain policy handles stairs, slopes, and curbs; a separate object policy lifts, carries,
-      and pushes boxes.`
+    linksHtml: `<a href="https://sage-physicalai.github.io/dexmanip_survey.github.io/">project page</a> /
+      <a href="https://arxiv.org/abs/2612.24999">arxiv</a> /
+      <a href="https://sage-physicalai.github.io/dexmanip_survey.github.io/#why">animation</a>`,
+    abstractHtml: `We review how dexterous hands select subtasks (System 2), generate motion
+      (System 1), and regulate contact (System 0). Drawing on parallels with legged locomotion,
+      we examine how these layers exchange commands and feedback, and why learning to recover
+      from slip requires data that video alone cannot provide.`
   },
   {
     id: "forge",
@@ -467,6 +544,70 @@ window.PUBLICATIONS = [
       different kinds of blemishes, make-ups, and accessories.
       We also generate large-scale (800K), diverse, and high-fidelity hand images, paired with
       perfect-aligned 3D labels, called DARTset.`
+  },
+  {
+    id: "internw0-delta",
+    authorRole: "other",
+    media: {
+      image: "images/internw0-delta_teaser.webp",
+      video: "images/internw0-delta.mp4",
+      ratio: "1400 / 700"
+    },
+    titleHref: "https://sage-physicalai.github.io/InternW0-Delta/",
+    titleHtml: `<span class="small-caps">InternW0-Δ</span>: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data`,
+    authors: [
+      "Xingyu Miao*", "Zizun Li*", "Baole Fang*", "Kaiwen Song*", "Tenghui Wang*",
+      "Hanxue Zhang", "Yating Wang", "Xudong Li*", "Yuping He", "Xueyuan Wei", "Chao Gao",
+      "Xijie Yang*", "Yingxiang Xu", "Kerui Ren", "Wenqi Guo", "Jianjun Zhou", "Xinzhe Wang",
+      "Weiguang Zhao", "Ni Yang", "Zetao Cai", "Yufei Xue", "Hengjie Li", "Zeyu He",
+      "Yuanzhen Zhou", "Rong Fu", "Jianyang Zhang", "Siwei Cui", "Fuxian Huang",
+      "Yunsong Zhou", "Xing Gao", "Yifei Yao", "Qiaojun Yu", "Kailin Li", "Ming Zhou",
+      "Mu Huang", "Xinyue Li", "Wenze Cui", "Bingqi Jiang", "Xueyue Zhu", "Junting Dong†",
+      "Haoyu Guo†", "Tao Lu†", "Mulin Yu†", "Bowen Zhou", "Bin Zhao", "Tianfan Xue",
+      "Weinan Zhang†", "Chunhua Shen†"
+    ],
+    markerTitles: { "*": "Equal contribution", "†": "Corresponding author" },
+    venueHtml: `<strong><em>ICLR</em>, 2027</strong>`,
+    linksHtml: `<a href="https://sage-physicalai.github.io/InternW0-Delta/">project page</a>
+      /
+      <a href="https://arxiv.org/abs/2609.31394">arxiv</a>
+      /
+      <a href="https://github.com/InternRobotics/InternW0-Delta">code</a>
+      /
+      <a href="https://huggingface.co/collections/InternRobotics/internw0">models</a>
+      /
+      <a href="https://sage-physicalai.github.io/InternW0-Delta/assets/videos/web/main-20260927/main-demo.mp4">video</a>`,
+    abstractHtml: `<span class="small-caps">InternW0-Δ</span> brings predictive dynamics into robot
+      action generation without rolling out future video at inference. Coupled video and action experts
+      learn from over 23,000 hours of robot, handheld-interface, and egocentric data, while future-state
+      and 4D tracking supervision encode motion and interaction geometry. Cached visual context enables
+      efficient action generation, with real-world evaluations spanning gripper and dexterous-hand
+      manipulation.`
+  },
+  {
+    id: "extendbfm",
+    authorRole: "other",
+    media: {
+      // Figure 1 and the real-robot segment of the project highlight reel, at source speed.
+      image: "images/extendbfm.webp",
+      video: "images/extendbfm.mp4",
+      ratio: "1700 / 1168"
+    },
+    titleHref: "https://extendbfm.github.io/",
+    titleHtml: `Extending Behavior Foundation Models for Interaction-Aware Humanoid Control`,
+    authors: [
+      "Kangning Yin*", "Weishuai Zeng*", "Xiang Zhuo*", "Qiang Zhang", "Yang Li", "Kailin Li",
+      "Dahua Lin", "Ming Zhou†", "Weinan Zhang†"
+    ],
+    markerTitles: { "*": "Equal contribution", "†": "Corresponding author" },
+    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
+    linksHtml: `<a href="https://extendbfm.github.io/">project page</a> /
+      <a href="https://arxiv.org/abs/2612.26057">arxiv</a> /
+      <a href="https://extendbfm.github.io/assets/video/ExtendBFM_full_web.mp4">video</a>`,
+    abstractHtml: `ExtendBFM uses a single whole-body controller to climb stairs, lift boxes,
+      and carry a chair. It pairs motion references with labels that specify when and where the
+      humanoid should make contact. In simulation, the controller achieved 98.5% success on
+      terrain interaction and 63.6% on object interaction.`
   },
   {
     id: "sage-labbench",
@@ -541,45 +682,6 @@ window.PUBLICATIONS = [
       objects respond to contact, and generate videos from which a robot can recover useful actions.
       Three of four models moved the correct arm in at least 98% of trials, but even the best model
       moved the correct finger in only 30% of single-finger trials.`
-  },
-  {
-    id: "internw0-delta",
-    authorRole: "other",
-    media: {
-      image: "images/internw0-delta_teaser.webp",
-      video: "images/internw0-delta.mp4",
-      ratio: "1400 / 700"
-    },
-    titleHref: "https://sage-physicalai.github.io/InternW0-Delta/",
-    titleHtml: `<span class="small-caps">InternW0-Δ</span>: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data`,
-    authors: [
-      "Xingyu Miao*", "Zizun Li*", "Baole Fang*", "Kaiwen Song*", "Tenghui Wang*",
-      "Hanxue Zhang", "Yating Wang", "Xudong Li*", "Yuping He", "Xueyuan Wei", "Chao Gao",
-      "Xijie Yang*", "Yingxiang Xu", "Kerui Ren", "Wenqi Guo", "Jianjun Zhou", "Xinzhe Wang",
-      "Weiguang Zhao", "Ni Yang", "Zetao Cai", "Yufei Xue", "Hengjie Li", "Zeyu He",
-      "Yuanzhen Zhou", "Rong Fu", "Jianyang Zhang", "Siwei Cui", "Fuxian Huang",
-      "Yunsong Zhou", "Xing Gao", "Yifei Yao", "Qiaojun Yu", "Kailin Li", "Ming Zhou",
-      "Mu Huang", "Xinyue Li", "Wenze Cui", "Bingqi Jiang", "Xueyue Zhu", "Junting Dong†",
-      "Haoyu Guo†", "Tao Lu†", "Mulin Yu†", "Bowen Zhou", "Bin Zhao", "Tianfan Xue",
-      "Weinan Zhang†", "Chunhua Shen†"
-    ],
-    markerTitles: { "*": "Equal contribution", "†": "Corresponding author" },
-    venueHtml: `<strong><em>arXiv</em>, 2026</strong>`,
-    linksHtml: `<a href="https://sage-physicalai.github.io/InternW0-Delta/">project page</a>
-      /
-      <a href="https://arxiv.org/abs/2609.31394">arxiv</a>
-      /
-      <a href="https://github.com/InternRobotics/InternW0-Delta">code</a>
-      /
-      <a href="https://huggingface.co/collections/InternRobotics/internw0">models</a>
-      /
-      <a href="https://sage-physicalai.github.io/InternW0-Delta/assets/videos/web/main-20260927/main-demo.mp4">video</a>`,
-    abstractHtml: `<span class="small-caps">InternW0-Δ</span> brings predictive dynamics into robot
-      action generation without rolling out future video at inference. Coupled video and action experts
-      learn from over 23,000 hours of robot, handheld-interface, and egocentric data, while future-state
-      and 4D tracking supervision encode motion and interaction geometry. Cached visual context enables
-      efficient action generation, with real-world evaluations spanning gripper and dexterous-hand
-      manipulation.`
   },
   {
     id: "internw0",
